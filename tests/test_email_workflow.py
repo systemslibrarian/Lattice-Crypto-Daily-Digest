@@ -5,7 +5,8 @@ import importlib.util
 import io
 import os
 from pathlib import Path
-from tempfile import TemporaryDirectory
+
+import pytest
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,18 +50,38 @@ def test_send_email_missing_smtp_config_fails_without_leaking_password() -> None
     assert "super-secret-password" not in output
 
 
-def test_find_latest_digest_uses_latest_yyyy_mm_dd_file() -> None:
+def test_find_latest_digest_prefers_canonical_files(tmp_path, monkeypatch) -> None:
     module = _load_email_script()
-    with TemporaryDirectory() as tmp:
-        digests = Path(tmp)
-        (digests / "2026-05-22.md").write_text("old", encoding="utf-8")
-        (digests / "2026-05-24.md").write_text("new", encoding="utf-8")
-        (digests / "notes.md").write_text("ignore", encoding="utf-8")
+    monkeypatch.delenv("LATTICE_DIGEST_ALLOW_LEGACY_FALLBACK", raising=False)
+    canonical = tmp_path / "2026" / "daily"
+    canonical.mkdir(parents=True)
+    wanted = canonical / "2026-05-24.md"
+    for path in (wanted, tmp_path / wanted.name, tmp_path / "2026-05-22.md",
+                 canonical / "2027-05-25.md", canonical / "2026-05-26-error.md"):
+        path.write_text("fixture", encoding="utf-8")
+    assert module.find_latest_digest(tmp_path) == wanted
+    monkeypatch.setenv("LATTICE_DIGEST_ALLOW_LEGACY_FALLBACK", "1")
+    assert module.find_latest_digest(tmp_path) == wanted
+    wanted.unlink()
+    assert module.find_latest_digest(tmp_path) == tmp_path / wanted.name
 
-        latest = module.find_latest_digest(digests)
 
-    assert latest is not None
-    assert latest.name == "2026-05-24.md"
+@pytest.mark.parametrize("exists", [True, False])
+def test_mail_only_selects_the_verified_date(tmp_path, monkeypatch, exists) -> None:
+    module = _load_email_script()
+    monkeypatch.setattr(module, "project_root", lambda: tmp_path)
+    for name in module.REQUIRED_ENV:
+        monkeypatch.setenv(name, "unused fixture")
+    selected = []
+    monkeypatch.setattr(module, "send_digest_email", lambda path, env: selected.append(path))
+    root = tmp_path / "digests" / "2026" / "daily"
+    root.mkdir(parents=True)
+    wanted = root / "2026-12-04.md"
+    (root / "2026-12-05.md").write_text("unrelated", encoding="utf-8")
+    if exists:
+        wanted.write_text("verified", encoding="utf-8")
+    assert module.main("2026-12-04") == (0 if exists else 1)
+    assert selected == ([wanted] if exists else [])
 
 
 def test_daily_workflow_exists_and_uses_secret_for_smtp_password() -> None:
@@ -88,8 +109,11 @@ def test_daily_workflow_verifies_generated_outputs() -> None:
         "python -m lattice_digest.run --since 36h --output markdown,json --send none "
         "--collector github_actions --quality-status provisional --run-mode daily"
     ) in workflow
-    assert 'markdown_path="digests/${digest_date}.md"' in workflow
-    assert 'json_path="data/${digest_date}.json"' in workflow
+    assert '--report-date-file "$RUNNER_TEMP/digest-report-date"' in workflow
+    assert "daily_digest_path(sys.argv[1])" in workflow
+    assert "daily_data_path(sys.argv[1])" in workflow
+    assert "missing verified Markdown path" in workflow
+    assert "missing verified JSON path" in workflow
     assert "test -f papers.db" in workflow
     assert "json.load(handle)" in workflow
     assert 'metadata.get("collector") in {"github_actions", "local_codex"}' in workflow
@@ -138,7 +162,7 @@ def test_daily_workflow_skips_email_when_smtp_secrets_are_missing() -> None:
     assert '&& [ -n "$SMTP_PASSWORD" ]' in workflow
     assert '&& [ -n "$DIGEST_EMAIL_FROM" ]' in workflow
     assert '&& [ -n "$DIGEST_EMAIL_TO" ]' in workflow
-    assert "python scripts/send_latest_digest_email.py" in workflow
+    assert 'python scripts/send_latest_digest_email.py --date "$DIGEST_DATE"' in workflow
     assert "Email sending skipped: SMTP secrets not configured." in workflow
     assert "exit 1" not in workflow
 

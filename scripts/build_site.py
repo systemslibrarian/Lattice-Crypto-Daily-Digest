@@ -29,11 +29,16 @@ import datetime as _dt
 import html
 import json
 import re
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Iterable
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT / "src"))
+
+from lattice_digest.artifact_paths import list_digest_markdown
 
 SITE_TITLE = "格密码科研情报 · Lattice Crypto Research Digest"
 SITE_TAGLINE = "Daily retrieval, ranking, and Chinese-language synthesis of lattice cryptography & PQC research."
@@ -317,9 +322,7 @@ def load_digests() -> list[Digest]:
     digests: list[Digest] = []
 
     daily_dir = REPO_ROOT / "digests"
-    for path in sorted(daily_dir.glob("*.md")):
-        if path.name == ".gitkeep":
-            continue
+    for path in list_digest_markdown(daily_dir, "daily"):
         raw = path.read_text(encoding="utf-8")
         slug = path.stem
         digests.append(
@@ -334,7 +337,7 @@ def load_digests() -> list[Digest]:
             )
         )
 
-    for path in sorted((daily_dir / "weekly").glob("*.md")):
+    for path in list_digest_markdown(daily_dir, "weekly"):
         raw = path.read_text(encoding="utf-8")
         slug = path.stem
         digests.append(
@@ -348,7 +351,7 @@ def load_digests() -> list[Digest]:
             )
         )
 
-    for path in sorted((daily_dir / "monthly").glob("*.md")):
+    for path in list_digest_markdown(daily_dir, "monthly"):
         raw = path.read_text(encoding="utf-8")
         slug = path.stem
         digests.append(

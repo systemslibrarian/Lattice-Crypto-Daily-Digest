@@ -3,8 +3,10 @@ from __future__ import annotations
 import re
 import os
 import warnings
+from collections.abc import Callable
 from datetime import date
 from pathlib import Path
+from typing import Literal
 
 
 DAILY_RE = re.compile(r"^(?P<date>\d{4}-\d{2}-\d{2})\.(?P<suffix>md|json)$")
@@ -155,3 +157,26 @@ def parse_weekly_artifact_path(path: Path) -> str | None:
 def parse_monthly_artifact_path(path: Path) -> str | None:
     match = MONTHLY_RE.match(path.name)
     return match.group("month") if match else None
+
+def list_digest_markdown(
+    root: Path, period: Literal["daily", "weekly", "monthly"], *,
+    allow_legacy_fallback: bool | None = None,
+) -> list[Path]:
+    """Find one Markdown digest per period key, preferring canonical copies."""
+    locations: dict[str, tuple[Callable[[Path], str | None], Callable[[str], Path], Path]] = {
+        "daily": (parse_daily_artifact_path, lambda key: daily_digest_path(key, root=root), root),
+        "weekly": (parse_weekly_artifact_path, lambda key: weekly_digest_path(key, root=root), root / "weekly"),
+        "monthly": (parse_monthly_artifact_path, lambda key: monthly_digest_path(key, root=root), root / "monthly"),
+    }
+    parse_key, canonical_path, legacy_dir = locations[period]
+    by_key: dict[str, Path] = {}
+    if legacy_fallback_allowed(allow_legacy_fallback):
+        for path in legacy_dir.glob("*.md"):
+            key = parse_key(path)
+            if key is not None and path.is_file():
+                by_key[key] = path
+    for path in root.glob(f"[0-9][0-9][0-9][0-9]/{period}/*.md"):
+        key = parse_key(path)
+        if key is not None and path == canonical_path(key) and path.is_file():
+            by_key[key] = path
+    return [by_key[key] for key in sorted(by_key)]

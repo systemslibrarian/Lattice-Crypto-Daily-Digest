@@ -50,6 +50,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
             "Useful for scratch QA; preserves the normal data/YYYY/daily and digests/YYYY/daily layout."
         ),
     )
+    parser.add_argument("--report-date-file", type=Path, help="Write the selected report date after a successful run.")
     parser.add_argument("--target-date", default=None, help="Output report date in YYYY-MM-DD format.")
     parser.add_argument("--collector", choices=("local_codex", "github_actions"), default=None)
     parser.add_argument(
@@ -452,6 +453,8 @@ def main(argv: list[str] | None = None) -> int:
             )
         )
         _print_source_health(source_health)
+        if args.report_date_file is not None:
+            args.report_date_file.write_text(digest_date.isoformat() + "\n", encoding="utf-8")
         return 0
 
     written: list[Path] = []
@@ -482,6 +485,8 @@ def main(argv: list[str] | None = None) -> int:
         for warning in context.warnings:
             print(f"- {warning}")
     _print_source_health(source_health)
+    if args.report_date_file is not None:
+        args.report_date_file.write_text(digest_date.isoformat() + "\n", encoding="utf-8")
     return 0
 
 

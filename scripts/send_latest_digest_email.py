@@ -1,11 +1,18 @@
 from __future__ import annotations
 
+import argparse
 import os
-import re
 import smtplib
 import sys
 from email.message import EmailMessage
 from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT / "src"))
+
+from lattice_digest.artifact_paths import daily_digest_path, list_digest_markdown
 
 
 REQUIRED_ENV = (
@@ -21,17 +28,14 @@ LEGACY_ENV_ALIASES = {
     "DIGEST_EMAIL_FROM": "MAIL_FROM",
     "DIGEST_EMAIL_TO": "MAIL_TO",
 }
-DIGEST_RE = re.compile(r"^\d{4}-\d{2}-\d{2}\.md$")
 
 
 def project_root() -> Path:
-    return Path(__file__).resolve().parents[1]
+    return PROJECT_ROOT
 
 
 def find_latest_digest(digests_dir: Path) -> Path | None:
-    if not digests_dir.exists():
-        return None
-    candidates = sorted(path for path in digests_dir.glob("*.md") if DIGEST_RE.match(path.name))
+    candidates = list_digest_markdown(digests_dir, "daily")
     return candidates[-1] if candidates else None
 
 
@@ -76,16 +80,21 @@ def send_digest_email(digest_path: Path, env: dict[str, str]) -> None:
         smtp.send_message(message)
 
 
-def main() -> int:
+def main(report_date: str | None = None) -> int:
     env = normalize_env(dict(os.environ))
     missing = missing_env(env)
     if missing:
         print("missing SMTP configuration: " + ", ".join(missing), file=sys.stderr)
         return 1
 
-    digest_path = find_latest_digest(project_root() / "digests")
-    if digest_path is None:
-        print("no digest found in digests/YYYY-MM-DD.md", file=sys.stderr)
+    root = project_root() / "digests"
+    try:
+        digest_path = daily_digest_path(report_date, root=root) if report_date else find_latest_digest(root)
+    except ValueError as exc:
+        print(f"invalid digest date: {exc}", file=sys.stderr)
+        return 1
+    if digest_path is None or not digest_path.is_file():
+        print(f"no digest found: {digest_path or root / 'YYYY/daily/YYYY-MM-DD.md'}", file=sys.stderr)
         return 1
 
     try:
@@ -99,4 +108,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    parser = argparse.ArgumentParser(description="Email one daily digest.")
+    parser.add_argument("--date", help="Send the canonical report for this exact date.")
+    raise SystemExit(main(parser.parse_args().date))

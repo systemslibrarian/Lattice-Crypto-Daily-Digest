@@ -81,6 +81,7 @@ def test_output_root_writes_scratch_artifacts_without_overwriting_authoritative_
     monkeypatch.setattr(run_module, "build_source", lambda config: FakeSource(config))
     monkeypatch.setattr(run_module, "rank_records", lambda incoming, taxonomy, keywords, negative: list(incoming))
 
+    report_date_file = tmp_path / "run-date"
     result = run_module.main(
         [
             "--date",
@@ -89,6 +90,8 @@ def test_output_root_writes_scratch_artifacts_without_overwriting_authoritative_
             "markdown,json",
             "--send",
             "none",
+            "--report-date-file",
+            str(report_date_file),
             "--output-root",
             str(scratch_root),
             "--config-dir",
@@ -97,6 +100,7 @@ def test_output_root_writes_scratch_artifacts_without_overwriting_authoritative_
     )
 
     assert result == 0
+    assert report_date_file.read_text(encoding="utf-8") == "2026-07-01\n"
 
     scratch_json = daily_data_path("2026-07-01", scratch_root / "data")
     scratch_md = daily_digest_path("2026-07-01", scratch_root / "digests")

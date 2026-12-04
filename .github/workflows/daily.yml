@@ -42,14 +42,23 @@ jobs:
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
         run: |
-          python -m lattice_digest.run --since 36h --output markdown,json --send none --collector github_actions --quality-status provisional --run-mode daily
+          python -m lattice_digest.run --since 36h --output markdown,json --send none --collector github_actions --quality-status provisional --run-mode daily --report-date-file "$RUNNER_TEMP/digest-report-date"
 
       - name: Verify generated artifacts
         run: |
           set -euo pipefail
-          digest_date="$(TZ=Asia/Singapore date +'%Y-%m-%d')"
-          markdown_path="digests/${digest_date}.md"
-          json_path="data/${digest_date}.json"
+          digest_date="$(cat "$RUNNER_TEMP/digest-report-date")"
+          paths="$(python - "$digest_date" <<'PY'
+          import sys
+
+          from lattice_digest.artifact_paths import daily_data_path, daily_digest_path
+
+          print(daily_digest_path(sys.argv[1]).as_posix())
+          print(daily_data_path(sys.argv[1]).as_posix())
+          PY
+          )"
+          markdown_path="${paths%%$'\n'*}"
+          json_path="${paths#*$'\n'}"
 
           test -f "$markdown_path"
           test -f "$json_path"
@@ -70,12 +79,14 @@ jobs:
           for section in "今日核心结论" "高优先级论文" "AI4Lattice 与机器学习辅助密码分析" "格基约简与经典攻击" "PQC 标准、原语与实现" "阅读队列与精读建议" "可孵化研究 idea 与导师讨论问题" "数据源健康与空报告处理"; do
             grep -q "$section" "$markdown_path"
           done
+          printf 'DIGEST_DATE=%s\nDIGEST_MARKDOWN=%s\nDIGEST_JSON=%s\n' \
+            "$digest_date" "$markdown_path" "$json_path" >> "$GITHUB_ENV"
 
       - name: Commit generated digest
         run: |
-          digest_date="$(TZ=Asia/Singapore date +'%Y-%m-%d')"
-          markdown_path="digests/${digest_date}.md"
-          json_path="data/${digest_date}.json"
+          digest_date="${DIGEST_DATE:?missing verified report date}"
+          markdown_path="${DIGEST_MARKDOWN:?missing verified Markdown path}"
+          json_path="${DIGEST_JSON:?missing verified JSON path}"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # The dated files are intentionally ignored for local runs. Force-add
@@ -99,7 +110,7 @@ jobs:
           DIGEST_EMAIL_TO: ${{ secrets.DIGEST_EMAIL_TO }}
         run: |
           if [ -n "$SMTP_HOST" ] && [ -n "$SMTP_PORT" ] && [ -n "$SMTP_USERNAME" ] && [ -n "$SMTP_PASSWORD" ] && [ -n "$DIGEST_EMAIL_FROM" ] && [ -n "$DIGEST_EMAIL_TO" ]; then
-            python scripts/send_latest_digest_email.py
+            python scripts/send_latest_digest_email.py --date "$DIGEST_DATE"
           else
             echo "Email sending skipped: SMTP secrets not configured."
           fi

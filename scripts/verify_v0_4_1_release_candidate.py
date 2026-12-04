@@ -36,8 +36,8 @@ def read_versions(root: Path) -> dict[str, str]:
 def validate_submission_contract(workflow_text: str) -> list[str]:
     failures: list[str] = []
     required = (
-        'markdown_path="digests/${digest_date}.md"',
-        'json_path="data/${digest_date}.json"',
+        'daily_digest_path(sys.argv[1])',
+        'daily_data_path(sys.argv[1])',
         'git add -f -- "$markdown_path" "$json_path"',
         "git add -- papers.db",
     )

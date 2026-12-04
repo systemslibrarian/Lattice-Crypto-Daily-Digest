@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_daily_workflow_force_adds_only_verified_dated_artifacts() -> None:
     workflow = (ROOT / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
 
-    assert 'markdown_path="digests/${digest_date}.md"' in workflow
-    assert 'json_path="data/${digest_date}.json"' in workflow
+    assert 'daily_digest_path(sys.argv[1])' in workflow
+    assert 'daily_data_path(sys.argv[1])' in workflow
     assert 'git add -f -- "$markdown_path" "$json_path"' in workflow
     assert "git add -- papers.db" in workflow
 
