@@ -1,0 +1,2666 @@
+{
+  "metadata": {
+    "target_date": "2026-12-23",
+    "run_date": "2026-12-23",
+    "since_window": "36h",
+    "total_records": 8,
+    "source_health": [
+      {
+        "source": "arxiv",
+        "health_status": "yellow",
+        "status": "yellow",
+        "raw_candidates": 188,
+        "raw_count": 188,
+        "normalized_candidates": 163,
+        "normalized_count": 163,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": "rate_limit",
+        "error_message": "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+registration-based+encryption%22%29&sortBy=lastUpdated",
+        "retryable": true,
+        "query_groups_total": 37,
+        "query_groups_success": 20,
+        "query_groups_failed": 17,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22registration-based+encryption+from+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+problem%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22isomorphism+of+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+automorphism+cryptography%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+post-quantum%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22structured+lattice+isomorphism%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+anonymous+credential%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+ring+signature%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+functional+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+zero-knowledge+proof%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+attribute-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error"
+        ],
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "health_status": "yellow",
+        "status": "yellow",
+        "raw_candidates": 50,
+        "raw_count": 50,
+        "normalized_candidates": 50,
+        "normalized_count": 50,
+        "date_filtered_candidates": 1,
+        "date_filtered_count": 1,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": null,
+        "error_message": null,
+        "retryable": false,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "source": "dblp",
+        "health_status": "red",
+        "status": "red",
+        "raw_candidates": 0,
+        "raw_count": 0,
+        "normalized_candidates": 0,
+        "normalized_count": 0,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": "warning",
+        "error_message": "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "retryable": true,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON"
+        ],
+        "errors": []
+      },
+      {
+        "source": "iacr_eprint",
+        "health_status": "green",
+        "status": "green",
+        "raw_candidates": 100,
+        "raw_count": 100,
+        "normalized_candidates": 100,
+        "normalized_count": 100,
+        "date_filtered_candidates": 30,
+        "date_filtered_count": 30,
+        "deduped_candidates": 8,
+        "relevance_filtered_candidates": 8,
+        "scoring_threshold_candidates": 8,
+        "final_records": 8,
+        "final_count": 8,
+        "error_type": null,
+        "error_message": null,
+        "retryable": false,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": "fetched",
+        "latest_feed_reachable": true,
+        "latest_feed_parsed": true,
+        "latest_feed_records": 100,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "source": "openalex",
+        "health_status": "yellow",
+        "status": "yellow",
+        "raw_candidates": 0,
+        "raw_count": 0,
+        "normalized_candidates": 0,
+        "normalized_count": 0,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": null,
+        "error_message": null,
+        "retryable": false,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "source": "semantic_scholar",
+        "health_status": "red",
+        "status": "red",
+        "raw_candidates": 0,
+        "raw_count": 0,
+        "normalized_candidates": 0,
+        "normalized_count": 0,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": "rate_limit",
+        "error_message": "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tunin",
+        "retryable": true,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": false,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [
+          "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+        ],
+        "errors": []
+      }
+    ],
+    "warnings": [
+      "iacr_eprint: fetched 30 candidate records",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22registration-based+encryption+from+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+problem%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22isomorphism+of+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+automorphism+cryptography%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+post-quantum%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22structured+lattice+isomorphism%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+anonymous+credential%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+ring+signature%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+functional+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+zero-knowledge+proof%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+attribute-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+      "arxiv: fetched 0 candidate records",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: fetched 0 candidate records",
+      "openalex: fetched 0 candidate records",
+      "crossref: fetched 1 candidate records",
+      "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+      "semantic_scholar: fetched 0 candidate records"
+    ],
+    "query_profile": "lattice-crypto-daily-digest",
+    "version": "0.1.0",
+    "collector": "github_actions",
+    "quality_status": "provisional",
+    "run_mode": "daily",
+    "coverage_start": "2026-12-21T13:18:39.566519+00:00",
+    "coverage_end": "2026-12-23T01:18:39.566519+00:00",
+    "backfill": false,
+    "supersedes": null
+  },
+  "records": [
+    {
+      "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+      "normalized_title": "clock glitching based fault injection attack on ml kem key generation",
+      "chinese_title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+      "authors": [
+        "Rohit L",
+        "Madhumitha Ramaswamy",
+        "Puja Mondal",
+        "Suparna Kundu",
+        "Angshuman Karmakar",
+        "Debayan Das"
+      ],
+      "abstract": "ML-KEM is a cryptographic scheme that can be used to establish a shared secret key over insecure channels. Although designed to resist classical and quantum cryptanalysis, its implementations remain vulnerable to physical attacks. We present a practical clock-glitch fault-injection attack against the key-generation routine on an STM32F303 microcontroller using ChipWhisperer-Lite. By skipping a single instruction that invokes error vector addition, the attack transforms the public-key relation to the error-free relation $\\mathbf{t}'=\\mathbf{A}\\mathbf{s}$. This enables complete recovery of the secret vector via Gaussian elimination. Across 2,041 trials, we achieve full recovery in 4.07% of attempts, with the vulnerable timing region located at approximately 82.3% of key-generation execution. The attack requires no spatial localisation on silicon hardware to trigger faults while using only one successful fault per recovery.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3527",
+      "pdf_url": "https://eprint.iacr.org/2026/3527.pdf",
+      "paper_id": "iacr:2026/3527",
+      "arxiv_id": null,
+      "eprint_id": "2026/3527",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "C01_MLKEM_Kyber",
+        "F03_Fault_Attacks",
+        "implementation_security",
+        "pqc_lattice_schemes"
+      ],
+      "keywords_matched": [
+        "clock glitch",
+        "cryptanalysis",
+        "cryptographic",
+        "fault injection",
+        "KEM",
+        "kem",
+        "ml-kem",
+        "ML-KEM"
+      ],
+      "negative_keywords_matched": [],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "标题命中核心格密码关键词：ml-kem。 摘要命中核心格密码关键词：ml-kem。 存在明确密码学/PQC上下文。 命中物理安全相关关键词：clock glitch, fault injection。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：C01_MLKEM_Kyber, F03_Fault_Attacks。",
+      "reading_priority": 1,
+      "title_en": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+      "title_zh": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+      "abstract_en": "ML-KEM is a cryptographic scheme that can be used to establish a shared secret key over insecure channels. Although designed to resist classical and quantum cryptanalysis, its implementations remain vulnerable to physical attacks. We present a practical clock-glitch fault-injection attack against the key-generation routine on an STM32F303 microcontroller using ChipWhisperer-Lite. By skipping a single instruction that invokes error vector addition, the attack transforms the public-key relation to the error-free relation $\\mathbf{t}'=\\mathbf{A}\\mathbf{s}$. This enables complete recovery of the secret vector via Gaussian elimination. Across 2,041 trials, we achieve full recovery in 4.07% of attempts, with the vulnerable timing region located at approximately 82.3% of key-generation execution. The attack requires no spatial localisation on silicon hardware to trigger faults while using only one successful fault per recovery.",
+      "abstract_zh": "model-generated zh summary: ML-KEM is a cryptographic scheme that can be used to establish a shared secret key over insecure channels. Although designed to resist classical and quantum cryptanalysis, its impl",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: ML-KEM is a cryptographic scheme that can be used to establish a shared secret key over insecure channels. Although designed to resist classical and quantum cryptanalysis, its impl",
+      "conclusion_zh": "model-generated zh summary: ML-KEM is a cryptographic scheme that can be used to establish a shared secret key over insecure channels. Although designed to resist classical and quantum cryptanalysis, its impl",
+      "lattice_crypto_relevance": "Concrete user relevance axes: ML-KEM/Kyber; Lattice cryptanalysis; PQC implementation/security",
+      "recommendation_level": "Strong",
+      "recommendation_score": 85,
+      "recommendation_reason": "Strong: ML-KEM/Kyber; Lattice cryptanalysis; PQC implementation/security; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "ML-KEM/Kyber",
+        "Lattice cryptanalysis",
+        "PQC implementation/security"
+      ],
+      "phd_application_relevance": "Medium: useful as related work or background for research planning.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 0,
+        "pqc_standard_relevance": 12,
+        "cryptanalysis_relevance": 18,
+        "implementation_security_relevance": 10,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 0,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 4
+      },
+      "research_value_score": 70,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3527"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3527"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3527",
+      "tags": [
+        "ML-KEM",
+        "SIS",
+        "Cryptanalysis",
+        "PQC Implementation"
+      ],
+      "research_tags": [
+        "ML-KEM",
+        "SIS",
+        "Cryptanalysis",
+        "PQC Implementation"
+      ],
+      "priority": 1,
+      "reading_priority_score": 85,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：ML-KEM/Kyber、Lattice cryptanalysis、PQC implementation/security。分数 85/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。它可作为 BKZ、primal/dual/hybrid attack 的 baseline、标签或代价模型来源。它可能服务 ML-KEM/ML-DSA 实现、安全工程、侧信道/故障或可复现实验叙事。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。",
+        "把其中的攻击代价模型作为 Swin-guided coordinate selection 或 hybrid ranking 的 baseline。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？",
+        "其中的 scoring 或 cost model 能否接入 primal、dual 或 hybrid attack 做可复现实验？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "C01_MLKEM_Kyber",
+          "F03_Fault_Attacks",
+          "implementation_security",
+          "pqc_lattice_schemes"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "clock glitch",
+              "cryptanalysis",
+              "cryptographic",
+              "fault injection",
+              "KEM",
+              "kem",
+              "ml-kem",
+              "ML-KEM"
+            ],
+            "field_matches": {
+              "title": [
+                "clock glitch",
+                "fault injection",
+                "KEM",
+                "kem",
+                "ml-kem",
+                "ML-KEM"
+              ],
+              "abstract": [
+                "cryptanalysis",
+                "cryptographic",
+                "KEM",
+                "kem",
+                "ml-kem",
+                "ML-KEM"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "C01_MLKEM_Kyber",
+              "F03_Fault_Attacks",
+              "implementation_security",
+              "pqc_lattice_schemes"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "标题命中核心格密码关键词：ml-kem。 摘要命中核心格密码关键词：ml-kem。 存在明确密码学/PQC上下文。 命中物理安全相关关键词：clock glitch, fault injection。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：C01_MLKEM_Kyber, F03_Fault_Attacks。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+      "normalized_title": "commit once prove every edit post quantum image provenance from signed lattice commitments",
+      "chinese_title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+      "authors": [
+        "Jipeng Zhang",
+        "Jiaheng Zhang"
+      ],
+      "abstract": "Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grayscale conversion, blurring, and resizing invalidate those signatures. Existing zero-knowledge provenance systems re-prove a camera hash in a large circuit, need gigabytes of camera RAM, or use pre-quantum elliptic curves. We present Stele, an image-edit provenance system without in-circuit hashing. At capture, the camera's trusted computing base decodes the JPEG into canonical pixels and computes a 2,560 B lattice commitment that is statistically hiding in zero-knowledge mode. The camera signs that digest with FIPS 204 ML-DSA-65. At edit time, an untrusted editor proves the edit by opening that commitment directly, with no hashing inside the proof. Stele relies only on quantum-resistant assumptions: Module-SIS, ML-DSA-65, SHAKE256, and AES. In the classical random-oracle and ideal-cipher models, we prove honest-camera edit unforgeability, weak-opening knowledge soundness, and statistical zero knowledge without Module-LWE. On a 1.104 GHz board matching the four-core Cortex-A35 of Sony's BIONZ XR camera processor under a 512 MiB RAM budget, capture takes 1.46–3.37 s in 95.1–151.7 MiB RAM, or 1.94–4.11 s without AES instructions. JPEG decoding takes 0.21–0.51 s and commitment 1.25–2.86 s. On 8 AMD EPYC 9755 cores with 16 threads on one CCD, Stele proves seven headline 12–30 megapixel (MP) zero-knowledge edits in 0.14–0.72 s and 0.15–0.91 GiB RAM with 286–297 KB proofs. Rotations, 4×/8× downscales, crop compositions, and monotone tone curves take 0.16–1.15 s. At 30 MP on those 8 cores, Stele proves crop and grayscale 577–1,355× faster in 227–263× less RAM than HyperVerITAS, and every headline edit 513–1,938× faster than VerITAS Mode 1's hash bridge.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3532",
+      "pdf_url": "https://eprint.iacr.org/2026/3532.pdf",
+      "paper_id": "iacr:2026/3532",
+      "arxiv_id": null,
+      "eprint_id": "2026/3532",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "advanced_lattice_protocols",
+        "B01_LWE_Family",
+        "B02_LWR_SIS_NTRU",
+        "C02_MLDSA_Dilithium",
+        "D02_Lattice_ZK_Commitment",
+        "F04_Countermeasures",
+        "G01_NIST_PQC",
+        "implementation_security",
+        "lwe_sis_ntru_foundations",
+        "pqc_lattice_schemes",
+        "standardization_and_deployment"
+      ],
+      "keywords_matched": [
+        "commitment",
+        "FIPS 204",
+        "hiding",
+        "lattice commitment",
+        "LWE",
+        "lwe",
+        "ML-DSA",
+        "ml-dsa",
+        "Module-LWE",
+        "module-lwe",
+        "Module-SIS",
+        "module-sis",
+        "post-quantum",
+        "quantum-resistant",
+        "signature",
+        "SIS",
+        "sis",
+        "zero-knowledge"
+      ],
+      "negative_keywords_matched": [
+        "zero-knowledge"
+      ],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "摘要命中核心格密码关键词：lwe, ml-dsa, module-lwe, module-sis, sis。 存在明确密码学/PQC上下文。 命中 PQC 关键词且存在格密码上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, B02_LWR_SIS_NTRU, C02_MLDSA_Dilithium, D02_Lattice_ZK_Commitment, F04_Countermeasures, G01_NIST_PQC。",
+      "reading_priority": 1,
+      "title_en": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+      "title_zh": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+      "abstract_en": "Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grayscale conversion, blurring, and resizing invalidate those signatures. Existing zero-knowledge provenance systems re-prove a camera hash in a large circuit, need gigabytes of camera RAM, or use pre-quantum elliptic curves. We present Stele, an image-edit provenance system without in-circuit hashing. At capture, the camera's trusted computing base decodes the JPEG into canonical pixels and computes a 2,560 B lattice commitment that is statistically hiding in zero-knowledge mode. The camera signs that digest with FIPS 204 ML-DSA-65. At edit time, an untrusted editor proves the edit by opening that commitment directly, with no hashing inside the proof. Stele relies only on quantum-resistant assumptions: Module-SIS, ML-DSA-65, SHAKE256, and AES. In the classical random-oracle and ideal-cipher models, we prove honest-camera edit unforgeability, weak-opening knowledge soundness, and statistical zero knowledge without Module-LWE. On a 1.104 GHz board matching the four-core Cortex-A35 of Sony's BIONZ XR camera processor under a 512 MiB RAM budget, capture takes 1.46–3.37 s in 95.1–151.7 MiB RAM, or 1.94–4.11 s without AES instructions. JPEG decoding takes 0.21–0.51 s and commitment 1.25–2.86 s. On 8 AMD EPYC 9755 cores with 16 threads on one CCD, Stele proves seven headline 12–30 megapixel (MP) zero-knowledge edits in 0.14–0.72 s and 0.15–0.91 GiB RAM with 286–297 KB proofs. Rotations, 4×/8× downscales, crop compositions, and monotone tone curves take 0.16–1.15 s. At 30 MP on those 8 cores, Stele proves crop and grayscale 577–1,355× faster in 227–263× less RAM than HyperVerITAS, and every headline edit 513–1,938× faster than VerITAS Mode 1's hash bridge.",
+      "abstract_zh": "model-generated zh summary: Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grays",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grays",
+      "conclusion_zh": "model-generated zh summary: Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grays",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS; ML-DSA/Dilithium; Lattice signatures; Chameleon hash/trapdoor primitives; ZK-friendly PQ primitives; PQC implementation/security",
+      "recommendation_level": "Strong",
+      "recommendation_score": 88,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; ML-DSA/Dilithium; Lattice signatures; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS",
+        "ML-DSA/Dilithium",
+        "Lattice signatures",
+        "Chameleon hash/trapdoor primitives",
+        "ZK-friendly PQ primitives",
+        "PQC implementation/security"
+      ],
+      "phd_application_relevance": "High: useful for PhD reading, PI email, blog note, or project idea triage.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 12,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 10,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 6,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 88,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3532"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3532"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3532",
+      "tags": [
+        "LWE",
+        "MLWE",
+        "SIS",
+        "Module-SIS",
+        "ML-DSA",
+        "Commitments",
+        "PQC Implementation"
+      ],
+      "research_tags": [
+        "LWE",
+        "MLWE",
+        "SIS",
+        "Module-SIS",
+        "ML-DSA",
+        "Commitments",
+        "PQC Implementation"
+      ],
+      "priority": 1,
+      "reading_priority_score": 88,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS、ML-DSA/Dilithium、Lattice signatures。分数 88/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。它可能服务 ML-KEM/ML-DSA 实现、安全工程、侧信道/故障或可复现实验叙事。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "advanced_lattice_protocols",
+          "B01_LWE_Family",
+          "B02_LWR_SIS_NTRU",
+          "C02_MLDSA_Dilithium",
+          "D02_Lattice_ZK_Commitment",
+          "F04_Countermeasures",
+          "G01_NIST_PQC",
+          "implementation_security",
+          "lwe_sis_ntru_foundations",
+          "pqc_lattice_schemes",
+          "standardization_and_deployment"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "commitment",
+              "FIPS 204",
+              "hiding",
+              "lattice commitment",
+              "LWE",
+              "lwe",
+              "ML-DSA",
+              "ml-dsa",
+              "Module-LWE",
+              "module-lwe",
+              "Module-SIS",
+              "module-sis",
+              "post-quantum",
+              "quantum-resistant",
+              "signature",
+              "SIS",
+              "sis",
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "title": [
+                "commitment",
+                "lattice commitment",
+                "post-quantum"
+              ],
+              "abstract": [
+                "commitment",
+                "FIPS 204",
+                "hiding",
+                "lattice commitment",
+                "LWE",
+                "lwe",
+                "ML-DSA",
+                "ml-dsa",
+                "Module-LWE",
+                "module-lwe",
+                "Module-SIS",
+                "module-sis",
+                "quantum-resistant",
+                "signature",
+                "SIS",
+                "sis",
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "advanced_lattice_protocols",
+              "B01_LWE_Family",
+              "B02_LWR_SIS_NTRU",
+              "C02_MLDSA_Dilithium",
+              "D02_Lattice_ZK_Commitment",
+              "F04_Countermeasures",
+              "G01_NIST_PQC",
+              "implementation_security",
+              "lwe_sis_ntru_foundations",
+              "pqc_lattice_schemes",
+              "standardization_and_deployment"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [
+          {
+            "signal": "negative_keyword_matches",
+            "matches": [
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "abstract": [
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          }
+        ],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "摘要命中核心格密码关键词：lwe, ml-dsa, module-lwe, module-sis, sis。 存在明确密码学/PQC上下文。 命中 PQC 关键词且存在格密码上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, B02_LWR_SIS_NTRU, C02_MLDSA_Dilithium, D02_Lattice_ZK_Commitment, F04_Countermeasures, G01_NIST_PQC。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems",
+        "Lattice Advanced Primitives",
+        "General Cryptography / Privacy"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+      "normalized_title": "dovetail efficient aggregation of ml dsa signatures",
+      "chinese_title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+      "authors": [
+        "Alberto Centelles",
+        "Quang Dao",
+        "Justin Thaler"
+      ],
+      "abstract": "Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-curve signatures it replaces. Systems that check many signatures therefore need to compress them into one short proof that every signature in a batch is valid. For ML-DSA, this proof must cover both hashing (SHAKE256), which is cheap to prove over binary fields, and modular arithmetic, which is cheap to prove over prime fields. We present Dovetail, a lattice-based SNARK for aggregating ML-DSA signatures at all three security levels of the standard. On an Apple M5 Max laptop, our implementation aggregates about 27,000 ML-DSA-44 signatures per second. It compresses a batch of 32,768 signatures into a proof of about 114 KB, about 700 times smaller than the signatures themselves and 14 times smaller than the aggregate from recent work on ML-DSA aggregation by Zhang and Zhang (ePrint 2026). The proof grows by only about 1 KB each time the batch size doubles. For large enough batch sizes, checking the proof takes less work than verifying the signatures directly, and producing it takes only 22–33 times as much. Dovetail proves the SHAKE256 hashing in ML-DSA verification over a binary field and the modular arithmetic over prime fields, yet commits to every witness value only once, as bits, with a single lattice commitment scheme. A single joint opening then suffices for both the hashing and the arithmetic, which keeps the proof small. We prove Dovetail knowledge sound in the classical random-oracle model under Module-SIS.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3543",
+      "pdf_url": "https://eprint.iacr.org/2026/3543.pdf",
+      "paper_id": "iacr:2026/3543",
+      "arxiv_id": null,
+      "eprint_id": "2026/3543",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "advanced_lattice_protocols",
+        "B02_LWR_SIS_NTRU",
+        "C02_MLDSA_Dilithium",
+        "D02_Lattice_ZK_Commitment",
+        "E01_NTT_Polynomial_Arithmetic",
+        "implementation_security",
+        "lwe_sis_ntru_foundations",
+        "pqc_lattice_schemes"
+      ],
+      "keywords_matched": [
+        "commitment",
+        "lattice commitment",
+        "lattice-based",
+        "ML-DSA",
+        "ml-dsa",
+        "modular arithmetic",
+        "module-sis",
+        "Module-SIS",
+        "post-quantum",
+        "signature",
+        "SIS",
+        "sis"
+      ],
+      "negative_keywords_matched": [
+        "commitment scheme"
+      ],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "标题命中核心格密码关键词：ml-dsa。 摘要命中核心格密码关键词：ml-dsa, module-sis, sis。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B02_LWR_SIS_NTRU, C02_MLDSA_Dilithium, D02_Lattice_ZK_Commitment, E01_NTT_Polynomial_Arithmetic。",
+      "reading_priority": 1,
+      "title_en": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+      "title_zh": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+      "abstract_en": "Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-curve signatures it replaces. Systems that check many signatures therefore need to compress them into one short proof that every signature in a batch is valid. For ML-DSA, this proof must cover both hashing (SHAKE256), which is cheap to prove over binary fields, and modular arithmetic, which is cheap to prove over prime fields. We present Dovetail, a lattice-based SNARK for aggregating ML-DSA signatures at all three security levels of the standard. On an Apple M5 Max laptop, our implementation aggregates about 27,000 ML-DSA-44 signatures per second. It compresses a batch of 32,768 signatures into a proof of about 114 KB, about 700 times smaller than the signatures themselves and 14 times smaller than the aggregate from recent work on ML-DSA aggregation by Zhang and Zhang (ePrint 2026). The proof grows by only about 1 KB each time the batch size doubles. For large enough batch sizes, checking the proof takes less work than verifying the signatures directly, and producing it takes only 22–33 times as much. Dovetail proves the SHAKE256 hashing in ML-DSA verification over a binary field and the modular arithmetic over prime fields, yet commits to every witness value only once, as bits, with a single lattice commitment scheme. A single joint opening then suffices for both the hashing and the arithmetic, which keeps the proof small. We prove Dovetail knowledge sound in the classical random-oracle model under Module-SIS.",
+      "abstract_zh": "model-generated zh summary: Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-cur",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-cur",
+      "conclusion_zh": "model-generated zh summary: Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-cur",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS; ML-DSA/Dilithium; Lattice signatures; Chameleon hash/trapdoor primitives; ZK-friendly PQ primitives; PQC implementation/security",
+      "recommendation_level": "Strong",
+      "recommendation_score": 88,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; ML-DSA/Dilithium; Lattice signatures; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS",
+        "ML-DSA/Dilithium",
+        "Lattice signatures",
+        "Chameleon hash/trapdoor primitives",
+        "ZK-friendly PQ primitives",
+        "PQC implementation/security"
+      ],
+      "phd_application_relevance": "High: useful for PhD reading, PI email, blog note, or project idea triage.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 12,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 10,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 6,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 88,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3543"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3543"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3543",
+      "tags": [
+        "LWE",
+        "SIS",
+        "Module-SIS",
+        "ML-DSA",
+        "Commitments",
+        "PQC Implementation"
+      ],
+      "research_tags": [
+        "LWE",
+        "SIS",
+        "Module-SIS",
+        "ML-DSA",
+        "Commitments",
+        "PQC Implementation"
+      ],
+      "priority": 1,
+      "reading_priority_score": 88,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS、ML-DSA/Dilithium、Lattice signatures。分数 88/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。它可能服务 ML-KEM/ML-DSA 实现、安全工程、侧信道/故障或可复现实验叙事。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "advanced_lattice_protocols",
+          "B02_LWR_SIS_NTRU",
+          "C02_MLDSA_Dilithium",
+          "D02_Lattice_ZK_Commitment",
+          "E01_NTT_Polynomial_Arithmetic",
+          "implementation_security",
+          "lwe_sis_ntru_foundations",
+          "pqc_lattice_schemes"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "commitment",
+              "lattice commitment",
+              "lattice-based",
+              "ML-DSA",
+              "ml-dsa",
+              "modular arithmetic",
+              "module-sis",
+              "Module-SIS",
+              "post-quantum",
+              "signature",
+              "SIS",
+              "sis"
+            ],
+            "field_matches": {
+              "title": [
+                "ML-DSA",
+                "ml-dsa",
+                "signature"
+              ],
+              "abstract": [
+                "commitment",
+                "lattice commitment",
+                "lattice-based",
+                "ML-DSA",
+                "ml-dsa",
+                "modular arithmetic",
+                "module-sis",
+                "Module-SIS",
+                "post-quantum",
+                "signature",
+                "SIS",
+                "sis"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "advanced_lattice_protocols",
+              "B02_LWR_SIS_NTRU",
+              "C02_MLDSA_Dilithium",
+              "D02_Lattice_ZK_Commitment",
+              "E01_NTT_Polynomial_Arithmetic",
+              "implementation_security",
+              "lwe_sis_ntru_foundations",
+              "pqc_lattice_schemes"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [
+          {
+            "signal": "negative_keyword_matches",
+            "matches": [
+              "commitment scheme"
+            ],
+            "field_matches": {
+              "abstract": [
+                "commitment scheme"
+              ]
+            },
+            "score_delta": null
+          }
+        ],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "标题命中核心格密码关键词：ml-dsa。 摘要命中核心格密码关键词：ml-dsa, module-sis, sis。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B02_LWR_SIS_NTRU, C02_MLDSA_Dilithium, D02_Lattice_ZK_Commitment, E01_NTT_Polynomial_Arithmetic。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems",
+        "Lattice Advanced Primitives",
+        "General Cryptography / Privacy"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "Secret-Key CP-ABE for Unbounded Circuits from Plain LWE",
+      "normalized_title": "secret key cp abe for unbounded circuits from plain lwe",
+      "chinese_title": "Secret-Key CP-ABE for Unbounded Circuits from Plain LWE",
+      "authors": [
+        "Jaehyung Kim"
+      ],
+      "abstract": "From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achieve selective security with adaptive key and encryption queries while keeping the secret part of each attribute key polynomial in the security parameter alone. Using a fresh output mask and a local correction at each gate, we obtain our main technical ingredient, the first shift-hiding pseudorandom function (PRF) for unbounded circuits from plain LWE. This PRF also gives function-hiding reusable garbling for unbounded circuits with a private input encoder whose running time is independent of the size and depth of the circuit. We assume quasipolynomial hardness of LWE with superpolynomial modulus-to-noise ratios.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3530",
+      "pdf_url": "https://eprint.iacr.org/2026/3530.pdf",
+      "paper_id": "iacr:2026/3530",
+      "arxiv_id": null,
+      "eprint_id": "2026/3530",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "B01_LWE_Family",
+        "F04_Countermeasures",
+        "implementation_security",
+        "lwe_sis_ntru_foundations"
+      ],
+      "keywords_matched": [
+        "encryption",
+        "hiding",
+        "lwe",
+        "LWE"
+      ],
+      "negative_keywords_matched": [],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "标题命中核心格密码关键词：lwe。 摘要命中核心格密码关键词：lwe。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, F04_Countermeasures。",
+      "reading_priority": 1,
+      "title_en": "Secret-Key CP-ABE for Unbounded Circuits from Plain LWE",
+      "title_zh": "Secret-Key CP-ABE for Unbounded Circuits from Plain LWE",
+      "abstract_en": "From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achieve selective security with adaptive key and encryption queries while keeping the secret part of each attribute key polynomial in the security parameter alone. Using a fresh output mask and a local correction at each gate, we obtain our main technical ingredient, the first shift-hiding pseudorandom function (PRF) for unbounded circuits from plain LWE. This PRF also gives function-hiding reusable garbling for unbounded circuits with a private input encoder whose running time is independent of the size and depth of the circuit. We assume quasipolynomial hardness of LWE with superpolynomial modulus-to-noise ratios.",
+      "abstract_zh": "model-generated zh summary: From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achi",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achi",
+      "conclusion_zh": "model-generated zh summary: From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achi",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS; PQC implementation/security",
+      "recommendation_level": "Strong",
+      "recommendation_score": 85,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; PQC implementation/security; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS",
+        "PQC implementation/security"
+      ],
+      "phd_application_relevance": "Medium: useful as related work or background for research planning.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 0,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 10,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 0,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 70,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3530"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3530"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3530",
+      "tags": [
+        "LWE",
+        "SIS",
+        "PQC Implementation"
+      ],
+      "research_tags": [
+        "LWE",
+        "SIS",
+        "PQC Implementation"
+      ],
+      "priority": 1,
+      "reading_priority_score": 85,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS、PQC implementation/security。分数 85/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。它可能服务 ML-KEM/ML-DSA 实现、安全工程、侧信道/故障或可复现实验叙事。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "B01_LWE_Family",
+          "F04_Countermeasures",
+          "implementation_security",
+          "lwe_sis_ntru_foundations"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "encryption",
+              "hiding",
+              "lwe",
+              "LWE"
+            ],
+            "field_matches": {
+              "title": [
+                "lwe",
+                "LWE"
+              ],
+              "abstract": [
+                "encryption",
+                "hiding",
+                "lwe",
+                "LWE"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "B01_LWE_Family",
+              "F04_Countermeasures",
+              "implementation_security",
+              "lwe_sis_ntru_foundations"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "标题命中核心格密码关键词：lwe。 摘要命中核心格密码关键词：lwe。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, F04_Countermeasures。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems",
+        "Lattice Advanced Primitives"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
+      "normalized_title": "security margins at negligible cost in fhe bootstrapping with sparse secrets",
+      "chinese_title": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
+      "authors": [
+        "Ilaria Chillotti",
+        "Deokhwa Hong",
+        "Hyojun Kim",
+        "Yeongmin Lee",
+        "Yongwoo Lee",
+        "Damien Ligier",
+        "Eunmo Yang"
+      ],
+      "abstract": "Sparse secret keys are widely used in Fully Homomorphic Encryption (FHE) for efficiency. Sparse-secret encapsulation combines the benefits of dense secrets for secure encryption with large moduli and sparse secrets for efficient bootstrapping. However, Hou, Jiang, and Ogilvie (CRYPTO 2026) recently improved attacks on Ring Learning with Errors (RLWE) encryption with sparse secrets by exploiting the ring structure. Some parameter sets proposed in prior work have been reported to fall short of their claimed security levels given the updated attack estimates. Further attacks may lower the security of sparse secrets even more. This requires sparse secrets to be less sparse to maintain the same security level, which in turn makes bootstrapping less efficient. We propose a method that can increase the security margins of sparse secrets. Building on existing key-switching techniques, we use a smaller modulus during sparse-secret encapsulation in bootstrapping, requiring only minimal changes to the bootstrapping algorithm. CKKS typically uses RNS-based decomposition during key switching, which is not compatible with a smaller modulus, so we instead use a radix decomposition. We implement our method, run extensive benchmarks and noise measurements, study the theoretical noise behavior, and estimate the security of our parameter sets using state-of-the-art estimators. For example, the estimated security against sparse-secret attacks rises from 464.5 to 559.2 bits and from 161.8 to 183.7 bits for Hamming weights 128 and 32, respectively. In our benchmarks, bootstrapping runtime remains effectively unchanged. These results demonstrate that substantially larger security margins can be obtained without performance penalties, migration, or substantial engineering changes.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3528",
+      "pdf_url": "https://eprint.iacr.org/2026/3528.pdf",
+      "paper_id": "iacr:2026/3528",
+      "arxiv_id": null,
+      "eprint_id": "2026/3528",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "B01_LWE_Family",
+        "D01_FHE",
+        "fhe",
+        "lwe_sis_ntru_foundations"
+      ],
+      "keywords_matched": [
+        "bootstrapping",
+        "ckks",
+        "CKKS",
+        "encryption",
+        "fhe",
+        "FHE",
+        "FHE bootstrapping",
+        "fully homomorphic encryption",
+        "homomorphic encryption",
+        "key switching",
+        "learning with errors",
+        "Learning With Errors",
+        "Learning with Errors",
+        "ring learning with errors",
+        "Ring Learning with Errors",
+        "Ring Learning With Errors",
+        "rlwe",
+        "RLWE"
+      ],
+      "negative_keywords_matched": [],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "标题命中核心格密码关键词：fhe。 摘要命中核心格密码关键词：ckks, fhe, fully homomorphic encryption, learning with errors, ring learning with errors, rlwe。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, D01_FHE。",
+      "reading_priority": 1,
+      "title_en": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
+      "title_zh": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
+      "abstract_en": "Sparse secret keys are widely used in Fully Homomorphic Encryption (FHE) for efficiency. Sparse-secret encapsulation combines the benefits of dense secrets for secure encryption with large moduli and sparse secrets for efficient bootstrapping. However, Hou, Jiang, and Ogilvie (CRYPTO 2026) recently improved attacks on Ring Learning with Errors (RLWE) encryption with sparse secrets by exploiting the ring structure. Some parameter sets proposed in prior work have been reported to fall short of their claimed security levels given the updated attack estimates. Further attacks may lower the security of sparse secrets even more. This requires sparse secrets to be less sparse to maintain the same security level, which in turn makes bootstrapping less efficient. We propose a method that can increase the security margins of sparse secrets. Building on existing key-switching techniques, we use a smaller modulus during sparse-secret encapsulation in bootstrapping, requiring only minimal changes to the bootstrapping algorithm. CKKS typically uses RNS-based decomposition during key switching, which is not compatible with a smaller modulus, so we instead use a radix decomposition. We implement our method, run extensive benchmarks and noise measurements, study the theoretical noise behavior, and estimate the security of our parameter sets using state-of-the-art estimators. For example, the estimated security against sparse-secret attacks rises from 464.5 to 559.2 bits and from 161.8 to 183.7 bits for Hamming weights 128 and 32, respectively. In our benchmarks, bootstrapping runtime remains effectively unchanged. These results demonstrate that substantially larger security margins can be obtained without performance penalties, migration, or substantial engineering changes.",
+      "abstract_zh": "model-generated zh summary: Sparse secret keys are widely used in Fully Homomorphic Encryption (FHE) for efficiency. Sparse-secret encapsulation combines the benefits of dense secrets for secure encryption wi",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: Sparse secret keys are widely used in Fully Homomorphic Encryption (FHE) for efficiency. Sparse-secret encapsulation combines the benefits of dense secrets for secure encryption wi",
+      "conclusion_zh": "model-generated zh summary: Sparse secret keys are widely used in Fully Homomorphic Encryption (FHE) for efficiency. Sparse-secret encapsulation combines the benefits of dense secrets for secure encryption wi",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS; Lattice cryptanalysis; FHE/lattice HE",
+      "recommendation_level": "Strong",
+      "recommendation_score": 85,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; Lattice cryptanalysis; FHE/lattice HE; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS",
+        "Lattice cryptanalysis",
+        "FHE/lattice HE"
+      ],
+      "phd_application_relevance": "High: useful for PhD reading, PI email, blog note, or project idea triage.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 0,
+        "cryptanalysis_relevance": 18,
+        "implementation_security_relevance": 0,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 0,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 78,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3528"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3528"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3528",
+      "tags": [
+        "LWE",
+        "RLWE",
+        "SIS",
+        "FHE"
+      ],
+      "research_tags": [
+        "LWE",
+        "RLWE",
+        "SIS",
+        "FHE"
+      ],
+      "priority": 1,
+      "reading_priority_score": 85,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS、Lattice cryptanalysis、FHE/lattice HE。分数 85/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。它扩展了格密码主线中的 FHE、CKKS/BFV/BGV/TFHE 或 bootstrapping 背景。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "B01_LWE_Family",
+          "D01_FHE",
+          "fhe",
+          "lwe_sis_ntru_foundations"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "bootstrapping",
+              "ckks",
+              "CKKS",
+              "encryption",
+              "fhe",
+              "FHE",
+              "FHE bootstrapping",
+              "fully homomorphic encryption",
+              "homomorphic encryption",
+              "key switching",
+              "learning with errors",
+              "Learning With Errors",
+              "Learning with Errors",
+              "ring learning with errors",
+              "Ring Learning with Errors",
+              "Ring Learning With Errors",
+              "rlwe",
+              "RLWE"
+            ],
+            "field_matches": {
+              "title": [
+                "bootstrapping",
+                "fhe",
+                "FHE",
+                "FHE bootstrapping"
+              ],
+              "abstract": [
+                "bootstrapping",
+                "ckks",
+                "CKKS",
+                "encryption",
+                "fhe",
+                "FHE",
+                "fully homomorphic encryption",
+                "homomorphic encryption",
+                "key switching",
+                "learning with errors",
+                "Learning With Errors",
+                "Learning with Errors",
+                "ring learning with errors",
+                "Ring Learning with Errors",
+                "Ring Learning With Errors",
+                "rlwe",
+                "RLWE"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "B01_LWE_Family",
+              "D01_FHE",
+              "fhe",
+              "lwe_sis_ntru_foundations"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "标题命中核心格密码关键词：fhe。 摘要命中核心格密码关键词：ckks, fhe, fully homomorphic encryption, learning with errors, ring learning with errors, rlwe。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, D01_FHE。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+      "normalized_title": "whiteout low overhead statistical zero knowledge for lattice based succinct arguments",
+      "chinese_title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+      "authors": [
+        "Quang Dao",
+        "Markos Georghiades",
+        "Amirhossein Khajehpour",
+        "Alberto Centelles",
+        "Omid Bodaghi",
+        "Giuseppe Vitto",
+        "Mohammadtaghi Badakhshan",
+        "Fengrun Liu",
+        "Jiapeng Zhang",
+        "Justin Thaler"
+      ],
+      "abstract": "Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) proves RISC-V executions of up to $2^{30}$ cycles with proofs of about 100 KB that verify in tens of milliseconds. But these arguments are not zero knowledge, and existing lattice-based zero-knowledge arguments have large proofs, slow verification, or hide the witness only computationally under Module-LWE. We present Whiteout, a compiler that makes any sumcheck-based argument over Akita statistically zero knowledge and keeps it sound under Module-SIS. Whiteout ports the BlindFold recipe for elliptic-curve arguments (Vega, S&P 2026) to lattices: hide the prover's messages, defer the verifier's checks on them, randomize the witness of those checks, and prove the randomized statement without zero knowledge. As in the LaZer toolkit (ePrint 2026), the prover randomizes only the short witness left after a few Akita folds, using an LNP22-style $\\Sigma$-protocol (CRYPTO 2022). The overhead thus stays nearly fixed as the statement grows. For efficiency, structured projections check the exact norm of the masked witness with no digits or range checks, and Gärtner's iterative rejection sampling (CRYPTO 2025) narrows the mask. We implement Whiteout and measure its overhead on Jolt and Aerie (ePrint 2026), which aggregates Falcon signatures. For Jolt traces of $2^{20}$ to $2^{24}$ cycles, enough to prove possession of a valid mobile driving licence, it adds 7 to 13 KiB to the proof and, on one thread, 2.2 to 25% to proving time and 7 to 10 ms to verification. For 32,768 Falcon-512 signatures in Aerie, it adds 12.4 KiB (0.9%) to the aggregate and 0.17 s to aggregation with 16 threads. Against the LaZer toolkit, the closest prior system, Whiteout's zero knowledge is over 40 times cheaper for the verifier and also adds less to proof size and proving time.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3534",
+      "pdf_url": "https://eprint.iacr.org/2026/3534.pdf",
+      "paper_id": "iacr:2026/3534",
+      "arxiv_id": null,
+      "eprint_id": "2026/3534",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "advanced_lattice_protocols",
+        "B01_LWE_Family",
+        "B02_LWR_SIS_NTRU",
+        "C03_Falcon_FNDSA",
+        "D02_Lattice_ZK_Commitment",
+        "E02_Sampling_Trapdoors",
+        "E03_Software_Optimization",
+        "implementation_security",
+        "lwe_sis_ntru_foundations",
+        "pqc_lattice_schemes"
+      ],
+      "keywords_matched": [
+        "commitment",
+        "Falcon",
+        "falcon",
+        "FALCON",
+        "lattice-based",
+        "lattice-based zero-knowledge",
+        "LWE",
+        "lwe",
+        "Module-LWE",
+        "module-lwe",
+        "module-sis",
+        "Module-SIS",
+        "post-quantum",
+        "rejection sampling",
+        "RISC-V",
+        "risc-v",
+        "signature",
+        "sis",
+        "SIS",
+        "zero-knowledge"
+      ],
+      "negative_keywords_matched": [
+        "zero-knowledge"
+      ],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "摘要命中核心格密码关键词：falcon, lwe, module-lwe, module-sis, sis。 存在明确密码学/PQC上下文。 命中格密码实现相关关键词：rejection sampling, risc-v。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, B02_LWR_SIS_NTRU, C03_Falcon_FNDSA, D02_Lattice_ZK_Commitment, E02_Sampling_Trapdoors, E03_Software_Optimization。",
+      "reading_priority": 1,
+      "title_en": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+      "title_zh": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+      "abstract_en": "Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) proves RISC-V executions of up to $2^{30}$ cycles with proofs of about 100 KB that verify in tens of milliseconds. But these arguments are not zero knowledge, and existing lattice-based zero-knowledge arguments have large proofs, slow verification, or hide the witness only computationally under Module-LWE. We present Whiteout, a compiler that makes any sumcheck-based argument over Akita statistically zero knowledge and keeps it sound under Module-SIS. Whiteout ports the BlindFold recipe for elliptic-curve arguments (Vega, S&P 2026) to lattices: hide the prover's messages, defer the verifier's checks on them, randomize the witness of those checks, and prove the randomized statement without zero knowledge. As in the LaZer toolkit (ePrint 2026), the prover randomizes only the short witness left after a few Akita folds, using an LNP22-style $\\Sigma$-protocol (CRYPTO 2022). The overhead thus stays nearly fixed as the statement grows. For efficiency, structured projections check the exact norm of the masked witness with no digits or range checks, and Gärtner's iterative rejection sampling (CRYPTO 2025) narrows the mask. We implement Whiteout and measure its overhead on Jolt and Aerie (ePrint 2026), which aggregates Falcon signatures. For Jolt traces of $2^{20}$ to $2^{24}$ cycles, enough to prove possession of a valid mobile driving licence, it adds 7 to 13 KiB to the proof and, on one thread, 2.2 to 25% to proving time and 7 to 10 ms to verification. For 32,768 Falcon-512 signatures in Aerie, it adds 12.4 KiB (0.9%) to the aggregate and 0.17 s to aggregation with 16 threads. Against the LaZer toolkit, the closest prior system, Whiteout's zero knowledge is over 40 times cheaper for the verifier and also adds less to proof size and proving time.",
+      "abstract_zh": "model-generated zh summary: Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) p",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) p",
+      "conclusion_zh": "model-generated zh summary: Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) p",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS; FN-DSA/Falcon; Lattice signatures; Chameleon hash/trapdoor primitives; ZK-friendly PQ primitives; PQC implementation/security",
+      "recommendation_level": "Strong",
+      "recommendation_score": 86,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; FN-DSA/Falcon; Lattice signatures; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS",
+        "FN-DSA/Falcon",
+        "Lattice signatures",
+        "Chameleon hash/trapdoor primitives",
+        "ZK-friendly PQ primitives",
+        "PQC implementation/security"
+      ],
+      "phd_application_relevance": "High: useful for PhD reading, PI email, blog note, or project idea triage.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 10,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 10,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 6,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 86,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3534"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3534"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3534",
+      "tags": [
+        "LWE",
+        "MLWE",
+        "SIS",
+        "Module-SIS",
+        "Falcon",
+        "Commitments",
+        "PQC Implementation"
+      ],
+      "research_tags": [
+        "LWE",
+        "MLWE",
+        "SIS",
+        "Module-SIS",
+        "Falcon",
+        "Commitments",
+        "PQC Implementation"
+      ],
+      "priority": 1,
+      "reading_priority_score": 86,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS、FN-DSA/Falcon、Lattice signatures。分数 86/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。它可能服务 ML-KEM/ML-DSA 实现、安全工程、侧信道/故障或可复现实验叙事。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "advanced_lattice_protocols",
+          "B01_LWE_Family",
+          "B02_LWR_SIS_NTRU",
+          "C03_Falcon_FNDSA",
+          "D02_Lattice_ZK_Commitment",
+          "E02_Sampling_Trapdoors",
+          "E03_Software_Optimization",
+          "implementation_security",
+          "lwe_sis_ntru_foundations",
+          "pqc_lattice_schemes"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "commitment",
+              "Falcon",
+              "falcon",
+              "FALCON",
+              "lattice-based",
+              "lattice-based zero-knowledge",
+              "LWE",
+              "lwe",
+              "Module-LWE",
+              "module-lwe",
+              "module-sis",
+              "Module-SIS",
+              "post-quantum",
+              "rejection sampling",
+              "RISC-V",
+              "risc-v",
+              "signature",
+              "sis",
+              "SIS",
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "title": [
+                "lattice-based"
+              ],
+              "abstract": [
+                "commitment",
+                "Falcon",
+                "falcon",
+                "FALCON",
+                "lattice-based",
+                "lattice-based zero-knowledge",
+                "LWE",
+                "lwe",
+                "Module-LWE",
+                "module-lwe",
+                "module-sis",
+                "Module-SIS",
+                "post-quantum",
+                "rejection sampling",
+                "RISC-V",
+                "risc-v",
+                "signature",
+                "sis",
+                "SIS",
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "advanced_lattice_protocols",
+              "B01_LWE_Family",
+              "B02_LWR_SIS_NTRU",
+              "C03_Falcon_FNDSA",
+              "D02_Lattice_ZK_Commitment",
+              "E02_Sampling_Trapdoors",
+              "E03_Software_Optimization",
+              "implementation_security",
+              "lwe_sis_ntru_foundations",
+              "pqc_lattice_schemes"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [
+          {
+            "signal": "negative_keyword_matches",
+            "matches": [
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "abstract": [
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          }
+        ],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "摘要命中核心格密码关键词：falcon, lwe, module-lwe, module-sis, sis。 存在明确密码学/PQC上下文。 命中格密码实现相关关键词：rejection sampling, risc-v。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family, B02_LWR_SIS_NTRU, C03_Falcon_FNDSA, D02_Lattice_ZK_Commitment, E02_Sampling_Trapdoors, E03_Software_Optimization。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems",
+        "Lattice Advanced Primitives",
+        "General Cryptography / Privacy"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "Shannon Rate Seeded Codes from Indistinguishability Obfuscation",
+      "normalized_title": "shannon rate seeded codes from indistinguishability obfuscation",
+      "chinese_title": "Shannon Rate Seeded Codes from Indistinguishability Obfuscation",
+      "authors": [
+        "Jesko Dujmovic",
+        "George Lu",
+        "Jad Silbak",
+        "Daniel Wichs"
+      ],
+      "abstract": "We study binary error-correcting codes capable of correcting all adversarial error patterns that can be efficiently generated in polynomial time. The goal is to correct a $p<1/4$ fraction of such errors with rate approaching the Shannon capacity $1-H(p)$, where $H$ is the binary entropy function. We consider seeded codes where the encoding and decoding procedures share a public random seed, but are otherwise deterministic. Several prior works showed that it is possible to beat information-theoretic bounds in this model, but they did not reach Shannon capacity. Lu, Silbak, and Wichs (CRYPTO '26) constructed secret-key and public-key codes achieving this rate, and gave a heuristic construction of seeded codes in the ideal obfuscation model, but left it open to obtain a standard-model scheme. In this work, we resolve this question. For every constant $0<p<1/2$, we first construct such list-decodable codes with rate approaching $1-H(p)$ and polynomial-size decoding lists, assuming indistinguishability obfuscation (iO) and strongly robust public-key pseudorandom codes. We instantiate the latter under variants of the McEliece assumption. For $p<1/4$, we then obtain unique decoding by additionally assuming the subexponential security of any one of LWE, DDH, QR, or DCR. These parameters are optimal. The above constructions achieve selective security: the message is selected before the public seed, but the errors may adaptively depend on the seed. In the random-oracle model, we obtain full adaptive security where the message can also depend on the seed. To successfully use iO, we needed to overcome several challenges by developing new technical tools of potentially independent interest. Firstly, we introduce and construct a new notion of puncturable pseudorandom codes. Secondly, we construct new types of evasive obfuscators from one-way functions for interesting predicates.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3523",
+      "pdf_url": "https://eprint.iacr.org/2026/3523.pdf",
+      "paper_id": "iacr:2026/3523",
+      "arxiv_id": null,
+      "eprint_id": "2026/3523",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "B01_LWE_Family",
+        "lwe_sis_ntru_foundations"
+      ],
+      "keywords_matched": [
+        "LWE",
+        "lwe"
+      ],
+      "negative_keywords_matched": [],
+      "relevance_score": 55,
+      "relevance_label": "C",
+      "reason": "摘要命中核心格密码关键词：lwe。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family。",
+      "reading_priority": 3,
+      "title_en": "Shannon Rate Seeded Codes from Indistinguishability Obfuscation",
+      "title_zh": "Shannon Rate Seeded Codes from Indistinguishability Obfuscation",
+      "abstract_en": "We study binary error-correcting codes capable of correcting all adversarial error patterns that can be efficiently generated in polynomial time. The goal is to correct a $p<1/4$ fraction of such errors with rate approaching the Shannon capacity $1-H(p)$, where $H$ is the binary entropy function. We consider seeded codes where the encoding and decoding procedures share a public random seed, but are otherwise deterministic. Several prior works showed that it is possible to beat information-theoretic bounds in this model, but they did not reach Shannon capacity. Lu, Silbak, and Wichs (CRYPTO '26) constructed secret-key and public-key codes achieving this rate, and gave a heuristic construction of seeded codes in the ideal obfuscation model, but left it open to obtain a standard-model scheme. In this work, we resolve this question. For every constant $0<p<1/2$, we first construct such list-decodable codes with rate approaching $1-H(p)$ and polynomial-size decoding lists, assuming indistinguishability obfuscation (iO) and strongly robust public-key pseudorandom codes. We instantiate the latter under variants of the McEliece assumption. For $p<1/4$, we then obtain unique decoding by additionally assuming the subexponential security of any one of LWE, DDH, QR, or DCR. These parameters are optimal. The above constructions achieve selective security: the message is selected before the public seed, but the errors may adaptively depend on the seed. In the random-oracle model, we obtain full adaptive security where the message can also depend on the seed. To successfully use iO, we needed to overcome several challenges by developing new technical tools of potentially independent interest. Firstly, we introduce and construct a new notion of puncturable pseudorandom codes. Secondly, we construct new types of evasive obfuscators from one-way functions for interesting predicates.",
+      "abstract_zh": "model-generated zh summary: We study binary error-correcting codes capable of correcting all adversarial error patterns that can be efficiently generated in polynomial time. The goal is to correct a $p<1/4$ f",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: We study binary error-correcting codes capable of correcting all adversarial error patterns that can be efficiently generated in polynomial time. The goal is to correct a $p<1/4$ f",
+      "conclusion_zh": "model-generated zh summary: We study binary error-correcting codes capable of correcting all adversarial error patterns that can be efficiently generated in polynomial time. The goal is to correct a $p<1/4$ f",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS",
+      "recommendation_level": "Strong",
+      "recommendation_score": 85,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS"
+      ],
+      "phd_application_relevance": "Medium: useful as related work or background for research planning.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 0,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 0,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 0,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 60,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3523"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3523"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3523",
+      "tags": [
+        "LWE",
+        "SIS"
+      ],
+      "research_tags": [
+        "LWE",
+        "SIS"
+      ],
+      "priority": 3,
+      "reading_priority_score": 85,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS。分数 85/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 55,
+        "relevance_label": "C",
+        "decision": "include",
+        "matched_taxonomy": [
+          "B01_LWE_Family",
+          "lwe_sis_ntru_foundations"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "LWE",
+              "lwe"
+            ],
+            "field_matches": {
+              "abstract": [
+                "LWE",
+                "lwe"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "B01_LWE_Family",
+              "lwe_sis_ntru_foundations"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "摘要命中核心格密码关键词：lwe。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash"
+      ],
+      "report_buckets": []
+    },
+    {
+      "title": "Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market",
+      "normalized_title": "verbatim zero knowledge proofs of photo edits for cameras already on the market",
+      "chinese_title": "Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market",
+      "authors": [
+        "Jipeng Zhang",
+        "Jiaheng Zhang"
+      ],
+      "abstract": "Cameras following the Coalition for Content Provenance and Authenticity (C2PA) standard sign each photo at capture by hashing its compressed JPEG bytes with SHA-256. Any later edit, even a crop, breaks this signature. Zero-knowledge edit proofs show that a published photo is a permitted edit of a signed original without revealing the original. Yet prior systems need modified cameras that sign algebraic commitments to raw pixels. We present Verbatim, which proves edits directly from photos signed by unmodified C2PA cameras. In one binary-field zero-knowledge proof, Verbatim recomputes the camera's SHA-256 hash over the hidden JPEG, verifies decompression of the bitstream into hidden frequency blocks or pixels, and checks the edit. Verbatim supports all three C2PA hash layouts and baseline JPEG options. Lossless edits cover crop, redaction, grayscale, and 90°/180°/270° rotation. Pixel edits cover full-frame or cropped 2×/4×/8× downscaling via scaled-IDCT or RGB box filtering, public tone curves for brightness, contrast, levels, or gamma, and requantization. Statistical zero knowledge hides original pixels, cropped regions, and withheld metadata, while 128-bit knowledge soundness holds in the random-oracle model without proximity-gap conjectures. JPEG headers, file lengths, and the signed claim with its SHA-256 digest and certificate remain public, so edits of one capture stay linkable. On 8 EPYC 9755 cores, matching a consumer 8-core CPU, Verbatim proves a 12.5-megapixel (MP) quarter crop in 1.39 s with 4.8 GiB RAM. A half-scale 2× downscale takes 2.85 s and 11.5 GiB. Sub-megabyte proofs of 858–965 KB verify in 0.31–0.45 s. On this crop, Verbatim runs 614–870× faster than SHA-256-accelerated zero-knowledge virtual machines and beats ZK Jolt by 641× with 20× less RAM. On a 30 MP crop, it runs 1,390× faster than TilesProof-MT.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3533",
+      "pdf_url": "https://eprint.iacr.org/2026/3533.pdf",
+      "paper_id": "iacr:2026/3533",
+      "arxiv_id": null,
+      "eprint_id": "2026/3533",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-22",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "G02_TLS_IETF_Deployment",
+        "standardization_and_deployment"
+      ],
+      "keywords_matched": [
+        "certificate",
+        "commitment",
+        "signature",
+        "zero-knowledge"
+      ],
+      "negative_keywords_matched": [
+        "zero-knowledge"
+      ],
+      "relevance_score": 40,
+      "relevance_label": "C",
+      "reason": "存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：G02_TLS_IETF_Deployment。",
+      "reading_priority": 3,
+      "title_en": "Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market",
+      "title_zh": "Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market",
+      "abstract_en": "Cameras following the Coalition for Content Provenance and Authenticity (C2PA) standard sign each photo at capture by hashing its compressed JPEG bytes with SHA-256. Any later edit, even a crop, breaks this signature. Zero-knowledge edit proofs show that a published photo is a permitted edit of a signed original without revealing the original. Yet prior systems need modified cameras that sign algebraic commitments to raw pixels. We present Verbatim, which proves edits directly from photos signed by unmodified C2PA cameras. In one binary-field zero-knowledge proof, Verbatim recomputes the camera's SHA-256 hash over the hidden JPEG, verifies decompression of the bitstream into hidden frequency blocks or pixels, and checks the edit. Verbatim supports all three C2PA hash layouts and baseline JPEG options. Lossless edits cover crop, redaction, grayscale, and 90°/180°/270° rotation. Pixel edits cover full-frame or cropped 2×/4×/8× downscaling via scaled-IDCT or RGB box filtering, public tone curves for brightness, contrast, levels, or gamma, and requantization. Statistical zero knowledge hides original pixels, cropped regions, and withheld metadata, while 128-bit knowledge soundness holds in the random-oracle model without proximity-gap conjectures. JPEG headers, file lengths, and the signed claim with its SHA-256 digest and certificate remain public, so edits of one capture stay linkable. On 8 EPYC 9755 cores, matching a consumer 8-core CPU, Verbatim proves a 12.5-megapixel (MP) quarter crop in 1.39 s with 4.8 GiB RAM. A half-scale 2× downscale takes 2.85 s and 11.5 GiB. Sub-megabyte proofs of 858–965 KB verify in 0.31–0.45 s. On this crop, Verbatim runs 614–870× faster than SHA-256-accelerated zero-knowledge virtual machines and beats ZK Jolt by 641× with 20× less RAM. On a 30 MP crop, it runs 1,390× faster than TilesProof-MT.",
+      "abstract_zh": "model-generated zh summary: Cameras following the Coalition for Content Provenance and Authenticity (C2PA) standard sign each photo at capture by hashing its compressed JPEG bytes with SHA-256. Any later edit",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: Cameras following the Coalition for Content Provenance and Authenticity (C2PA) standard sign each photo at capture by hashing its compressed JPEG bytes with SHA-256. Any later edit",
+      "conclusion_zh": "model-generated zh summary: Cameras following the Coalition for Content Provenance and Authenticity (C2PA) standard sign each photo at capture by hashing its compressed JPEG bytes with SHA-256. Any later edit",
+      "lattice_crypto_relevance": "Concrete user relevance axes: Lattice signatures; Chameleon hash/trapdoor primitives; ZK-friendly PQ primitives",
+      "recommendation_level": "Strong",
+      "recommendation_score": 85,
+      "recommendation_reason": "Strong: Lattice signatures; Chameleon hash/trapdoor primitives; ZK-friendly PQ primitives; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "Lattice signatures",
+        "Chameleon hash/trapdoor primitives",
+        "ZK-friendly PQ primitives"
+      ],
+      "phd_application_relevance": "Medium: useful as related work or background for research planning.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 16,
+        "pqc_standard_relevance": 0,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 0,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 6,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 56,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3533"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3533"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-22",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3533",
+      "tags": [
+        "Commitments"
+      ],
+      "research_tags": [
+        "Commitments"
+      ],
+      "priority": 3,
+      "reading_priority_score": 85,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：Lattice signatures、Chameleon hash/trapdoor primitives、ZK-friendly PQ primitives。分数 85/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 40,
+        "relevance_label": "C",
+        "decision": "include",
+        "matched_taxonomy": [
+          "G02_TLS_IETF_Deployment",
+          "standardization_and_deployment"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "certificate",
+              "commitment",
+              "signature",
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "title": [
+                "zero-knowledge"
+              ],
+              "abstract": [
+                "certificate",
+                "commitment",
+                "signature",
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "G02_TLS_IETF_Deployment",
+              "standardization_and_deployment"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [
+          {
+            "signal": "negative_keyword_matches",
+            "matches": [
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "title": [
+                "zero-knowledge"
+              ],
+              "abstract": [
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          }
+        ],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：G02_TLS_IETF_Deployment。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Implementation / Side-channel / Systems",
+        "Lattice Advanced Primitives",
+        "General Cryptography / Privacy"
+      ],
+      "report_buckets": []
+    }
+  ],
+  "source_health": [
+    {
+      "source": "arxiv",
+      "health_status": "yellow",
+      "status": "yellow",
+      "raw_candidates": 188,
+      "raw_count": 188,
+      "normalized_candidates": 163,
+      "normalized_count": 163,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": "rate_limit",
+      "error_message": "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+registration-based+encryption%22%29&sortBy=lastUpdated",
+      "retryable": true,
+      "query_groups_total": 37,
+      "query_groups_success": 20,
+      "query_groups_failed": 17,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22registration-based+encryption+from+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+problem%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22isomorphism+of+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+automorphism+cryptography%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+post-quantum%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22structured+lattice+isomorphism%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+anonymous+credential%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+ring+signature%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+functional+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+zero-knowledge+proof%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+attribute-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error"
+      ],
+      "errors": []
+    },
+    {
+      "source": "crossref",
+      "health_status": "yellow",
+      "status": "yellow",
+      "raw_candidates": 50,
+      "raw_count": 50,
+      "normalized_candidates": 50,
+      "normalized_count": 50,
+      "date_filtered_candidates": 1,
+      "date_filtered_count": 1,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": null,
+      "error_message": null,
+      "retryable": false,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "source": "dblp",
+      "health_status": "red",
+      "status": "red",
+      "raw_candidates": 0,
+      "raw_count": 0,
+      "normalized_candidates": 0,
+      "normalized_count": 0,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": "warning",
+      "error_message": "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "retryable": true,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON"
+      ],
+      "errors": []
+    },
+    {
+      "source": "iacr_eprint",
+      "health_status": "green",
+      "status": "green",
+      "raw_candidates": 100,
+      "raw_count": 100,
+      "normalized_candidates": 100,
+      "normalized_count": 100,
+      "date_filtered_candidates": 30,
+      "date_filtered_count": 30,
+      "deduped_candidates": 8,
+      "relevance_filtered_candidates": 8,
+      "scoring_threshold_candidates": 8,
+      "final_records": 8,
+      "final_count": 8,
+      "error_type": null,
+      "error_message": null,
+      "retryable": false,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": "fetched",
+      "latest_feed_reachable": true,
+      "latest_feed_parsed": true,
+      "latest_feed_records": 100,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "source": "openalex",
+      "health_status": "yellow",
+      "status": "yellow",
+      "raw_candidates": 0,
+      "raw_count": 0,
+      "normalized_candidates": 0,
+      "normalized_count": 0,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": null,
+      "error_message": null,
+      "retryable": false,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "source": "semantic_scholar",
+      "health_status": "red",
+      "status": "red",
+      "raw_candidates": 0,
+      "raw_count": 0,
+      "normalized_candidates": 0,
+      "normalized_count": 0,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": "rate_limit",
+      "error_message": "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tunin",
+      "retryable": true,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": false,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [
+        "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      ],
+      "errors": []
+    }
+  ],
+  "warnings": [
+    "iacr_eprint: fetched 30 candidate records",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22registration-based+encryption+from+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+problem%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22isomorphism+of+lattices%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+automorphism+cryptography%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice+isomorphism+post-quantum%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22structured+lattice+isomorphism%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+anonymous+credential%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+ring+signature%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+functional+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+zero-knowledge+proof%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22PQC+attribute-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): HTTP 429 rate limit Unknown Error",
+    "arxiv: fetched 0 candidate records",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: fetched 0 candidate records",
+    "openalex: fetched 0 candidate records",
+    "crossref: fetched 1 candidate records",
+    "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+    "semantic_scholar: fetched 0 candidate records"
+  ]
+}
