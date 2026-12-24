@@ -1,0 +1,981 @@
+{
+  "metadata": {
+    "target_date": "2026-12-24",
+    "run_date": "2026-12-24",
+    "since_window": "36h",
+    "total_records": 2,
+    "source_health": [
+      {
+        "source": "arxiv",
+        "health_status": "yellow",
+        "status": "yellow",
+        "raw_candidates": 164,
+        "raw_count": 164,
+        "normalized_candidates": 155,
+        "normalized_count": 155,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": "timeout",
+        "error_message": "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3ASIS+OR+all%3A%22Short+Integer+Solution%22%29&sortBy=lastUpdatedDate",
+        "retryable": true,
+        "query_groups_total": 37,
+        "query_groups_success": 29,
+        "query_groups_failed": 8,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3ASIS+OR+all%3A%22Short+Integer+Solution%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3AKyber+OR+all%3AML-KEM%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+secure+aggregation+federated+learning%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+privacy-preserving+training%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22RLWE+encrypted+gradient+aggregation%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+          "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError"
+        ],
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "health_status": "yellow",
+        "status": "yellow",
+        "raw_candidates": 50,
+        "raw_count": 50,
+        "normalized_candidates": 50,
+        "normalized_count": 50,
+        "date_filtered_candidates": 1,
+        "date_filtered_count": 1,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": null,
+        "error_message": null,
+        "retryable": false,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "source": "dblp",
+        "health_status": "red",
+        "status": "red",
+        "raw_candidates": 0,
+        "raw_count": 0,
+        "normalized_candidates": 0,
+        "normalized_count": 0,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": "warning",
+        "error_message": "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "retryable": true,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+          "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON"
+        ],
+        "errors": []
+      },
+      {
+        "source": "iacr_eprint",
+        "health_status": "green",
+        "status": "green",
+        "raw_candidates": 100,
+        "raw_count": 100,
+        "normalized_candidates": 100,
+        "normalized_count": 100,
+        "date_filtered_candidates": 2,
+        "date_filtered_count": 2,
+        "deduped_candidates": 2,
+        "relevance_filtered_candidates": 2,
+        "scoring_threshold_candidates": 2,
+        "final_records": 2,
+        "final_count": 2,
+        "error_type": null,
+        "error_message": null,
+        "retryable": false,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": "fetched",
+        "latest_feed_reachable": true,
+        "latest_feed_parsed": true,
+        "latest_feed_records": 100,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "source": "openalex",
+        "health_status": "yellow",
+        "status": "yellow",
+        "raw_candidates": 0,
+        "raw_count": 0,
+        "normalized_candidates": 0,
+        "normalized_count": 0,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": null,
+        "error_message": null,
+        "retryable": false,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": null,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "source": "semantic_scholar",
+        "health_status": "red",
+        "status": "red",
+        "raw_candidates": 0,
+        "raw_count": 0,
+        "normalized_candidates": 0,
+        "normalized_count": 0,
+        "date_filtered_candidates": 0,
+        "date_filtered_count": 0,
+        "deduped_candidates": 0,
+        "relevance_filtered_candidates": 0,
+        "scoring_threshold_candidates": 0,
+        "final_records": 0,
+        "final_count": 0,
+        "error_type": "rate_limit",
+        "error_message": "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tunin",
+        "retryable": true,
+        "query_groups_total": 0,
+        "query_groups_success": 0,
+        "query_groups_failed": 0,
+        "api_key_used": false,
+        "latest_feed_status": null,
+        "latest_feed_reachable": null,
+        "latest_feed_parsed": null,
+        "latest_feed_records": 0,
+        "latest_feed_missing_expected": [],
+        "latest_feed_skipped_by_guard": false,
+        "warnings": [
+          "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+        ],
+        "errors": []
+      }
+    ],
+    "warnings": [
+      "iacr_eprint: fetched 2 candidate records",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3ASIS+OR+all%3A%22Short+Integer+Solution%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3AKyber+OR+all%3AML-KEM%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+secure+aggregation+federated+learning%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+privacy-preserving+training%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22RLWE+encrypted+gradient+aggregation%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+      "arxiv: fetched 0 candidate records",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "dblp: fetched 0 candidate records",
+      "openalex: fetched 0 candidate records",
+      "crossref: fetched 1 candidate records",
+      "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+      "semantic_scholar: fetched 0 candidate records"
+    ],
+    "query_profile": "lattice-crypto-daily-digest",
+    "version": "0.1.0",
+    "collector": "github_actions",
+    "quality_status": "provisional",
+    "run_mode": "daily",
+    "coverage_start": "2026-12-22T13:18:51.662276+00:00",
+    "coverage_end": "2026-12-24T01:18:51.662276+00:00",
+    "backfill": false,
+    "supersedes": null
+  },
+  "records": [
+    {
+      "title": "Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption",
+      "normalized_title": "succinct and adaptive attribute based encryption for circuits from learning with errors and witness encryption",
+      "chinese_title": "Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption",
+      "authors": [
+        "Shafik Nassar"
+      ],
+      "abstract": "Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for circuits are adaptive security and succinctness, where the lengths of ciphertexts and decryption keys are independent of the attribute length and policy size. Previously, achieving both properties for general circuits required functional encryption or indistinguishability obfuscation. In this work, we construct adaptively secure and succinct ABE for bounded-depth circuits from witness encryption and the learning with errors assumption with a subexponential modulus-to-noise ratio. We require only polynomial hardness of both assumptions. For one-bit messages, the lengths of ciphertexts, decryption keys and both master keys are polynomial in the security parameter and circuit depth, independently of the attribute length and policy size. At the heart of our construction is a new succinct argument for deterministic computation with statistical soundness on a single input from the learning with errors assumption.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3555",
+      "pdf_url": "https://eprint.iacr.org/2026/3555.pdf",
+      "paper_id": "iacr:2026/3555",
+      "arxiv_id": null,
+      "eprint_id": "2026/3555",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-23",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "B01_LWE_Family",
+        "lwe_sis_ntru_foundations"
+      ],
+      "keywords_matched": [
+        "cryptography",
+        "encryption",
+        "Learning With Errors",
+        "Learning with Errors",
+        "learning with errors"
+      ],
+      "negative_keywords_matched": [
+        "functional encryption"
+      ],
+      "relevance_score": 100,
+      "relevance_label": "A",
+      "reason": "标题命中核心格密码关键词：learning with errors。 摘要命中核心格密码关键词：learning with errors。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family。",
+      "reading_priority": 1,
+      "title_en": "Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption",
+      "title_zh": "Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption",
+      "abstract_en": "Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for circuits are adaptive security and succinctness, where the lengths of ciphertexts and decryption keys are independent of the attribute length and policy size. Previously, achieving both properties for general circuits required functional encryption or indistinguishability obfuscation. In this work, we construct adaptively secure and succinct ABE for bounded-depth circuits from witness encryption and the learning with errors assumption with a subexponential modulus-to-noise ratio. We require only polynomial hardness of both assumptions. For one-bit messages, the lengths of ciphertexts, decryption keys and both master keys are polynomial in the security parameter and circuit depth, independently of the attribute length and policy size. At the heart of our construction is a new succinct argument for deterministic computation with statistical soundness on a single input from the learning with errors assumption.",
+      "abstract_zh": "model-generated zh summary: Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for ci",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for ci",
+      "conclusion_zh": "model-generated zh summary: Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for ci",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS",
+      "recommendation_level": "Strong",
+      "recommendation_score": 85,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS"
+      ],
+      "phd_application_relevance": "Medium: useful as related work or background for research planning.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 0,
+        "cryptanalysis_relevance": 0,
+        "implementation_security_relevance": 0,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 0,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 60,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3555"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3555"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-23",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3555",
+      "tags": [
+        "LWE",
+        "SIS"
+      ],
+      "research_tags": [
+        "LWE",
+        "SIS"
+      ],
+      "priority": 1,
+      "reading_priority_score": 85,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS。分数 85/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "它直接服务 LWE/MLWE 与 ML-KEM 安全主线，可用于参数估计、攻击面梳理或方案比较。它可能支撑 Module-SIS 原语、承诺、签名或短平快小论文选题。",
+      "research_hooks": [
+        "检查能否改写成 Module-SIS commitment/chameleon hash 小原语，并给出更干净的参数化。",
+        "抽取参数、攻击假设和安全 margin，整理成可复现的 MLWE/ML-KEM estimation notebook。"
+      ],
+      "advisor_questions": [
+        "这篇工作的假设或结构能否转成 Module-SIS commitment / chameleon hash 方向，并形成足够的新意？",
+        "它的 LWE/MLWE 参数区间是否足够接近 ML-KEM，值得纳入我的主线吗？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 100,
+        "relevance_label": "A",
+        "decision": "include",
+        "matched_taxonomy": [
+          "B01_LWE_Family",
+          "lwe_sis_ntru_foundations"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "cryptography",
+              "encryption",
+              "Learning With Errors",
+              "Learning with Errors",
+              "learning with errors"
+            ],
+            "field_matches": {
+              "title": [
+                "encryption",
+                "Learning With Errors",
+                "Learning with Errors",
+                "learning with errors"
+              ],
+              "abstract": [
+                "cryptography",
+                "encryption",
+                "Learning With Errors",
+                "Learning with Errors",
+                "learning with errors"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "B01_LWE_Family",
+              "lwe_sis_ntru_foundations"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [
+          {
+            "signal": "negative_keyword_matches",
+            "matches": [
+              "functional encryption"
+            ],
+            "field_matches": {
+              "abstract": [
+                "functional encryption"
+              ]
+            },
+            "score_delta": null
+          }
+        ],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "标题命中核心格密码关键词：learning with errors。 摘要命中核心格密码关键词：learning with errors。 存在明确密码学/PQC上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：B01_LWE_Family。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Lattice Advanced Primitives"
+      ],
+      "report_buckets": [
+        "High-Priority Papers",
+        "Idea Bank Candidates",
+        "Paper Plan Candidates"
+      ]
+    },
+    {
+      "title": "RaCSS: A Rank-CVE Signature Scheme",
+      "normalized_title": "racss a rank cve signature scheme",
+      "chinese_title": "RaCSS: A Rank-CVE Signature Scheme",
+      "authors": [
+        "Cooper O’Kuhn",
+        "Tefjol Pllaha",
+        "Evelyn Sabo",
+        "Freeman Slaughter"
+      ],
+      "abstract": "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit the rank-metric analogue of the CVE (Cayrel-V\\'eron-El Yousfi Alaoui) identification scheme and adapt it into a competitive signature scheme, RaCSS. Starting from a $5$-pass zero-knowledge identification protocol whose soundness rests on the Rank Syndrome Decoding problem, we give full proofs of completeness, special soundness, and honest-verifier zero-knowledge, then apply the Fiat-Shamir transform with modern optimizations to obtain a compact non-interactive signature scheme. At $128$ bits of security, RaCSS attains a public key of roughly $40$ bytes and a signature under $10$ kB, on par with the leading code- and rank-based candidates in Round 2 of the NIST Call For Additional Digital Signatures process. Building on this, we construct the first known linkable ring signature in the rank metric, and prove its correctness, anonymity, linkability, and non-frameability in the random-oracle model -- with compact signatures for all rings of practical size. Finally, we exhibit a universal forgery attack against the rank-metric signature scheme of Bellini et al., wherein an adversary with no knowledge of any secret key can fraudulently pass every challenge the verifier poses, demonstrating that the underlying zero-knowledge proof is unsound.",
+      "source": "iacr_eprint",
+      "source_url": "https://eprint.iacr.org/2026/3556",
+      "pdf_url": "https://eprint.iacr.org/2026/3556.pdf",
+      "paper_id": "iacr:2026/3556",
+      "arxiv_id": null,
+      "eprint_id": "2026/3556",
+      "doi": null,
+      "venue": "IACR ePrint",
+      "venue_type": "preprint",
+      "publisher_or_source": "IACR",
+      "CCF_rank": "N/A",
+      "venue_status": "known",
+      "venue_expanded_security_crypto_systems_scope": true,
+      "venue_relevance": "direct",
+      "venue_confidence": "high",
+      "publication_date": "2026-12-23",
+      "announcement_date": null,
+      "update_date": null,
+      "first_seen_date": null,
+      "official_status_change_date": null,
+      "source_metadata_correction_date": null,
+      "manually_requested_backfill_date": null,
+      "selected_date_basis": "publication_date",
+      "freshness_bucket": "primary_today_new",
+      "freshness_reason": "publication_date within freshness window",
+      "primary_today_new_eligible": true,
+      "categories": [
+        "iacr_eprint"
+      ],
+      "taxonomy_tags": [
+        "G01_NIST_PQC",
+        "standardization_and_deployment"
+      ],
+      "keywords_matched": [
+        "cryptography",
+        "digital signature",
+        "post-quantum",
+        "post-quantum cryptography",
+        "signature",
+        "zero-knowledge"
+      ],
+      "negative_keywords_matched": [
+        "zero-knowledge"
+      ],
+      "relevance_score": 40,
+      "relevance_label": "C",
+      "reason": "存在明确密码学/PQC上下文。 命中通用 PQC 关键词，但尚未确认 lattice/Kyber/Dilithium/Falcon/FHE/LWE/SIS/NTRU/BKZ 上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：G01_NIST_PQC。 通用 PQC 但没有明确格基方案，最高限制为 C 类。",
+      "reading_priority": 3,
+      "title_en": "RaCSS: A Rank-CVE Signature Scheme",
+      "title_zh": "RaCSS: A Rank-CVE Signature Scheme",
+      "abstract_en": "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit the rank-metric analogue of the CVE (Cayrel-V\\'eron-El Yousfi Alaoui) identification scheme and adapt it into a competitive signature scheme, RaCSS. Starting from a $5$-pass zero-knowledge identification protocol whose soundness rests on the Rank Syndrome Decoding problem, we give full proofs of completeness, special soundness, and honest-verifier zero-knowledge, then apply the Fiat-Shamir transform with modern optimizations to obtain a compact non-interactive signature scheme. At $128$ bits of security, RaCSS attains a public key of roughly $40$ bytes and a signature under $10$ kB, on par with the leading code- and rank-based candidates in Round 2 of the NIST Call For Additional Digital Signatures process. Building on this, we construct the first known linkable ring signature in the rank metric, and prove its correctness, anonymity, linkability, and non-frameability in the random-oracle model -- with compact signatures for all rings of practical size. Finally, we exhibit a universal forgery attack against the rank-metric signature scheme of Bellini et al., wherein an adversary with no knowledge of any secret key can fraudulently pass every challenge the verifier poses, demonstrating that the underlying zero-knowledge proof is unsound.",
+      "abstract_zh": "model-generated zh summary: The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit th",
+      "conclusion": "",
+      "conclusion_en": "model-generated from available metadata: The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit th",
+      "conclusion_zh": "model-generated zh summary: The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit th",
+      "lattice_crypto_relevance": "Concrete user relevance axes: LWE/RLWE/MLWE; SIS/Module-SIS; ML-KEM/Kyber; ML-DSA/Dilithium; FN-DSA/Falcon; Lattice signatures; Ring/linkable ring signatures; Lattice cryptanalysis; Lattice reduction/BKZ/G6K; ZK-friendly PQ primitives; FHE/lattice HE",
+      "recommendation_level": "Strong",
+      "recommendation_score": 96,
+      "recommendation_reason": "Strong: LWE/RLWE/MLWE; SIS/Module-SIS; ML-KEM/Kyber; ML-DSA/Dilithium; risk flags: conclusion_en, source_health_missing.",
+      "user_relevance_tags": [
+        "LWE/RLWE/MLWE",
+        "SIS/Module-SIS",
+        "ML-KEM/Kyber",
+        "ML-DSA/Dilithium",
+        "FN-DSA/Falcon",
+        "Lattice signatures",
+        "Ring/linkable ring signatures",
+        "Lattice cryptanalysis",
+        "Lattice reduction/BKZ/G6K",
+        "ZK-friendly PQ primitives",
+        "FHE/lattice HE"
+      ],
+      "phd_application_relevance": "High: useful for PhD reading, PI email, blog note, or project idea triage.",
+      "recommendation_risk_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "recommendation_evidence_basis": [
+        "title",
+        "abstract",
+        "classifier_reason",
+        "taxonomy_tags",
+        "keywords",
+        "source_url",
+        "deterministic_user_axis_match"
+      ],
+      "recommendation_score_breakdown": {
+        "lattice_core_relevance": 26,
+        "pqc_standard_relevance": 12,
+        "cryptanalysis_relevance": 18,
+        "implementation_security_relevance": 0,
+        "AI4LC_relevance": 0,
+        "ZK_PQ_relevance": 6,
+        "venue_confidence": 3,
+        "source_health": 0,
+        "evidence_completeness": 8,
+        "PhD_application_value": 10,
+        "blog_or_note_value": 5,
+        "idea_generation_value": 8
+      },
+      "research_value_score": 96,
+      "primary_action_allowed": true,
+      "suggested_action": "Read today",
+      "TODO_VERIFY_flags": [
+        "conclusion_en",
+        "source_health_missing"
+      ],
+      "source_urls": [
+        "https://eprint.iacr.org/2026/3556"
+      ],
+      "source_refs": [
+        "https://eprint.iacr.org/2026/3556"
+      ],
+      "evidence_tier": "",
+      "source_health": "",
+      "date": "2026-12-23",
+      "year": "2026",
+      "url": "https://eprint.iacr.org/2026/3556",
+      "tags": [
+        "G01_NIST_PQC",
+        "standardization_and_deployment"
+      ],
+      "research_tags": [
+        "G01_NIST_PQC",
+        "standardization_and_deployment"
+      ],
+      "priority": 3,
+      "reading_priority_score": 96,
+      "priority_label": "必须精读",
+      "reason_for_priority": "必须精读：命中用户研究轴：LWE/RLWE/MLWE、SIS/Module-SIS、ML-KEM/Kyber、ML-DSA/Dilithium。分数 96/100；下一步动作：今日精读；风险：conclusion_en、source_health_missing。",
+      "why_it_matters": "存在明确密码学/PQC上下文。 命中通用 PQC 关键词，但尚未确认 lattice/Kyber/Dilithium/Falcon/FHE/LWE/SIS/NTRU/BKZ 上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：G01_NIST_PQC。 通用 PQC 但没有明确格基方案，最高限制为 C 类。",
+      "research_hooks": [
+        "保留为 related work 素材，用于加强 PQC/lattice motivation 段落。"
+      ],
+      "advisor_questions": [
+        "这篇是否只适合 related work，还是能支撑 PhD 申请研究主线中的一个清晰分支？"
+      ],
+      "source_health_ref": "iacr_eprint",
+      "ranking_explanation": {
+        "schema_version": 1,
+        "relevance_score": 40,
+        "relevance_label": "C",
+        "decision": "include",
+        "matched_taxonomy": [
+          "G01_NIST_PQC",
+          "standardization_and_deployment"
+        ],
+        "positive_signals": [
+          {
+            "signal": "keyword_matches",
+            "matches": [
+              "cryptography",
+              "digital signature",
+              "post-quantum",
+              "post-quantum cryptography",
+              "signature",
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "title": [
+                "signature"
+              ],
+              "abstract": [
+                "cryptography",
+                "digital signature",
+                "post-quantum",
+                "post-quantum cryptography",
+                "signature",
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          },
+          {
+            "signal": "taxonomy_matches",
+            "matches": [
+              "G01_NIST_PQC",
+              "standardization_and_deployment"
+            ],
+            "score_delta": null
+          },
+          {
+            "signal": "source_context",
+            "source": "iacr_eprint",
+            "venue": "IACR ePrint",
+            "score_delta": null
+          }
+        ],
+        "negative_signals": [
+          {
+            "signal": "negative_keyword_matches",
+            "matches": [
+              "zero-knowledge"
+            ],
+            "field_matches": {
+              "abstract": [
+                "zero-knowledge"
+              ]
+            },
+            "score_delta": null
+          }
+        ],
+        "thresholds": {
+          "A": {
+            "min": 80,
+            "max": 100
+          },
+          "B": {
+            "min": 60,
+            "max": 79
+          },
+          "C": {
+            "min": 40,
+            "max": 59
+          },
+          "D": {
+            "min": 0,
+            "max": 39
+          }
+        },
+        "notes": [
+          "存在明确密码学/PQC上下文。 命中通用 PQC 关键词，但尚未确认 lattice/Kyber/Dilithium/Falcon/FHE/LWE/SIS/NTRU/BKZ 上下文。 来源属于高价值密码学会议/期刊/数据库。 命中 taxonomy 标签：G01_NIST_PQC。 通用 PQC 但没有明确格基方案，最高限制为 C 类。",
+          "Signals are derived from the existing ranker output; exact score deltas are not exposed."
+        ]
+      },
+      "research_sections": [
+        "LWE / RLWE / MLWE",
+        "SIS / NTRU / Commitments / Chameleon Hash",
+        "BKZ / LLL / G6K / Lattice Reduction / Attacks",
+        "PQC Standards / ML-KEM / ML-DSA / Falcon",
+        "Lattice Advanced Primitives",
+        "General Cryptography / Privacy"
+      ],
+      "report_buckets": []
+    }
+  ],
+  "source_health": [
+    {
+      "source": "arxiv",
+      "health_status": "yellow",
+      "status": "yellow",
+      "raw_candidates": 164,
+      "raw_count": 164,
+      "normalized_candidates": 155,
+      "normalized_count": 155,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": "timeout",
+      "error_message": "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3ASIS+OR+all%3A%22Short+Integer+Solution%22%29&sortBy=lastUpdatedDate",
+      "retryable": true,
+      "query_groups_total": 37,
+      "query_groups_success": 29,
+      "query_groups_failed": 8,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3ASIS+OR+all%3A%22Short+Integer+Solution%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3AKyber+OR+all%3AML-KEM%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+secure+aggregation+federated+learning%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+privacy-preserving+training%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22RLWE+encrypted+gradient+aggregation%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+        "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError"
+      ],
+      "errors": []
+    },
+    {
+      "source": "crossref",
+      "health_status": "yellow",
+      "status": "yellow",
+      "raw_candidates": 50,
+      "raw_count": 50,
+      "normalized_candidates": 50,
+      "normalized_count": 50,
+      "date_filtered_candidates": 1,
+      "date_filtered_count": 1,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": null,
+      "error_message": null,
+      "retryable": false,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "source": "dblp",
+      "health_status": "red",
+      "status": "red",
+      "raw_candidates": 0,
+      "raw_count": 0,
+      "normalized_candidates": 0,
+      "normalized_count": 0,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": "warning",
+      "error_message": "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+      "retryable": true,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+        "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON"
+      ],
+      "errors": []
+    },
+    {
+      "source": "iacr_eprint",
+      "health_status": "green",
+      "status": "green",
+      "raw_candidates": 100,
+      "raw_count": 100,
+      "normalized_candidates": 100,
+      "normalized_count": 100,
+      "date_filtered_candidates": 2,
+      "date_filtered_count": 2,
+      "deduped_candidates": 2,
+      "relevance_filtered_candidates": 2,
+      "scoring_threshold_candidates": 2,
+      "final_records": 2,
+      "final_count": 2,
+      "error_type": null,
+      "error_message": null,
+      "retryable": false,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": "fetched",
+      "latest_feed_reachable": true,
+      "latest_feed_parsed": true,
+      "latest_feed_records": 100,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "source": "openalex",
+      "health_status": "yellow",
+      "status": "yellow",
+      "raw_candidates": 0,
+      "raw_count": 0,
+      "normalized_candidates": 0,
+      "normalized_count": 0,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": null,
+      "error_message": null,
+      "retryable": false,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": null,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "source": "semantic_scholar",
+      "health_status": "red",
+      "status": "red",
+      "raw_candidates": 0,
+      "raw_count": 0,
+      "normalized_candidates": 0,
+      "normalized_count": 0,
+      "date_filtered_candidates": 0,
+      "date_filtered_count": 0,
+      "deduped_candidates": 0,
+      "relevance_filtered_candidates": 0,
+      "scoring_threshold_candidates": 0,
+      "final_records": 0,
+      "final_count": 0,
+      "error_type": "rate_limit",
+      "error_message": "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tunin",
+      "retryable": true,
+      "query_groups_total": 0,
+      "query_groups_success": 0,
+      "query_groups_failed": 0,
+      "api_key_used": false,
+      "latest_feed_status": null,
+      "latest_feed_reachable": null,
+      "latest_feed_parsed": null,
+      "latest_feed_records": 0,
+      "latest_feed_missing_expected": [],
+      "latest_feed_skipped_by_guard": false,
+      "warnings": [
+        "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      ],
+      "errors": []
+    }
+  ],
+  "warnings": [
+    "iacr_eprint: fetched 2 candidate records",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3ASIS+OR+all%3A%22Short+Integer+Solution%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3AKyber+OR+all%3AML-KEM%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 3 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22post-quantum+secure+aggregation+federated+learning%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22lattice-based+privacy-preserving+training%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22RLWE+encrypted+gradient+aggregation%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22LWE-based+registration-based+encryption%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22Module-SIS+chameleon+hash%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: skipped https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.IT+OR+cat%3Amath.NT+OR+cat%3Amath.CO+OR+cat%3Acs.DS+OR+cat%3Acs.LG%29+AND+%28all%3A%22SIS-based+commitment%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=25 after 1 attempt(s): request error TimeoutError",
+    "arxiv: fetched 0 candidate records",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice+cryptography&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=LWE+SIS+NTRU+BKZ&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=Kyber+ML-KEM+Dilithium+ML-DSA+Falcon&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=fully+homomorphic+encryption+CKKS+BFV+BGV+TFHE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice+reduction+cryptanalysis&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+secure+aggregation+federated+learning&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=FHE+private+LLM+fine-tuning+RLWE&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+registration-based+encryption&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice+isomorphism+problem&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=Module-SIS+chameleon+hash&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: skipped https://dblp.org/search/publ/api?q=lattice-based+zero-knowledge+proof&format=json&h=25 after 1 attempt(s): HTTP 202 invalid JSON",
+    "dblp: fetched 0 candidate records",
+    "openalex: fetched 0 candidate records",
+    "crossref: fetched 1 candidate records",
+    "semantic_scholar: skipped https://api.semanticscholar.org/graph/v1/paper/search?query=lattice+cryptography+LWE+SIS+NTRU+BKZ+FHE+Kyber+ML-KEM+Dilithium+ML-DSA+Falcon+RLWE-based+secure+aggregation+federated+learning+FHE+private+LLM+fine-tuning+RLWE+LWE-based+registration-based+encryption+structured+lattice+isomorphism+lattice-based+anonymous+credential+LWE-based+functional+encryption&limit=10&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cvenue%2Cyear%2CpublicationDate%2CupdatedAt%2CreleaseDate%2CexternalIds%2Curl%2CopenAccessPdf after 3 attempt(s): HTTP 429 rate limit unknown error; body_preview={\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}",
+    "semantic_scholar: fetched 0 candidate records"
+  ]
+}
